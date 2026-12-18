@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "bytes": 1832,
+      "path": "assets/data/api_release_gate.json",
+      "sha256": "d9cf44f8e5cd4f88bf42bef671dac9c6b36d2510d370901099e5c6b47d2f7da9"
+    },
+    {
+      "bytes": 7211,
+      "path": "assets/data/current-observatory-status.json",
+      "sha256": "b7558ad621d171308e3f49e13b3a22affdad5b7d67746e8835775146729102c2"
+    },
+    {
+      "bytes": 1108655,
+      "path": "assets/data/england_30_day_evidence_review.json",
+      "sha256": "6a90ebe9c798610c05a1d56a530be4378af6199fdc6a32a9f0414b32d83581fd"
+    },
+    {
+      "bytes": 2691,
+      "path": "assets/data/public-release-status.json",
+      "sha256": "299b7f2f528ce417a256fe622c2fe42e51259c7eac8b73ab0a2bf3f22347229d"
+    },
+    {
+      "bytes": 17994,
+      "path": "assets/data/public-release-summary.json",
+      "sha256": "d8101da9a22bcbf5dcf6f3a58a4e10dc19643e792b31a6ee6a890c25dc823c7f"
+    },
+    {
+      "bytes": 43633,
+      "path": "current-data.html",
+      "sha256": "6a22124dde21fcb17966a9038460244ef23b5d00404d64f04e728f9ae9c5059d"
+    },
+    {
+      "bytes": 21007,
+      "path": "overall-report.html",
+      "sha256": "6bca3ba1bef391b3a136d5f8b6db95c678dbd484e8790e9583f98b224c0c1f0a"
+    },
+    {
+      "bytes": 23116,
+      "path": "readiness.html",
+      "sha256": "40e69619a0a5414a896e5a352b7d5e28f11177b3deca6760d552449a7ab980bc"
+    },
+    {
+      "bytes": 68216,
+      "path": "scientific-review.html",
+      "sha256": "24e40f1ffa5029cbcbd3622e6e3d64207e4c4b491391b33f3c98c4b4e65c0da4"
+    }
+  ],
+  "generated_at_utc": "2026-11-24T20:15:24+00:00",
+  "release_date": "2026-11-24",
+  "run_mode": "daily",
+  "schema": "aq26_public_history_snapshot_v1",
+  "scientific_boundary": "This folder preserves the public evidence state released on the stated date. It is a historical record, not a new source-attribution, health or compliance finding.",
+  "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+  "source_run_id": "45477825194",
+  "summary": {
+    "contextual_convergence_ready": null,
+    "data_availability_publication_allowed": true,
+    "england_wide_current_assessment_allowed": false,
+    "episode_investigation_ready": null,
+    "fresh_physical_site_count": 126,
+    "live_release_ready": true,
+    "measurement_publication_ready": null,
+    "physical_site_count": 133,
+    "scientific_claim_publication_allowed": false,
+    "timeseries_count": 237,
+    "website_publication_allowed": true
+  }
+}

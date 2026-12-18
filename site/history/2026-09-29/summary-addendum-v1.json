@@ -1,0 +1,22 @@
+{
+  "reason": "Versioned clarification of fields in the original, unchanged release sources; no scientific re-admission.",
+  "schema": "scc_air_quality_history_summary_addendum_v1",
+  "source_files_sha256": {
+    "assets/data/current-observatory-status.json": "e0f7ed59a5e240c54566f7da352076eb1908d39e60e4d095951b0b237bad2384",
+    "assets/data/public-release-status.json": "08e4a2aeb8620006423d1602db3d957d1b3c93082693f5a3f5b55949a0de39b8"
+  },
+  "source_manifest_sha256": "0842809950c6a2271599e76d8d9cd74b3201da7d4ce3299c53b1d534f1c689bc",
+  "summary": {
+    "contextual_convergence_ready": null,
+    "data_availability_publication_allowed": true,
+    "england_wide_current_assessment_allowed": false,
+    "episode_investigation_ready": null,
+    "fresh_physical_site_count": 0,
+    "live_release_ready": false,
+    "measurement_publication_ready": null,
+    "physical_site_count": 0,
+    "scientific_claim_publication_allowed": false,
+    "timeseries_count": 0,
+    "website_publication_allowed": true
+  }
+}

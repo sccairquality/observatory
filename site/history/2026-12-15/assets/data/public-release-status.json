@@ -1,0 +1,43 @@
+{
+  "authoritative_public_summary": "outputs/api/public_release_summary.json",
+  "claim_boundary": "The public website may report verified acquisition, quality screening and explicitly bounded record-linkage results. It may not convert them into source attribution or causal findings.",
+  "contract_sha256": "ee5be37a57d7611c057208a1b1ac3911d395e572815282b92899ac17e77f713c",
+  "convergence_message": "No fresh eligible episode was available for corroboration. Episode-level convergence was not applicable; configured join readiness is reported separately.",
+  "current_evidence_geography": "Partial English station sample",
+  "data_availability_publication_allowed": true,
+  "england_wide_current_assessment_allowed": false,
+  "environmental_assessment_message": "No England-wide current environmental assessment is published because the governed monitoring coverage and freshness gate was not met.",
+  "environmental_assessment_status": "not_assessable_incomplete_england_coverage",
+  "generated_at_utc": "2026-12-15T17:50:11+00:00",
+  "harvest_integrity": {
+    "complete_mandatory_harvest": false,
+    "mandatory_context_harvest_status": "degraded",
+    "mandatory_failures": [
+      "laqn_measurements",
+      "laqn_sites"
+    ],
+    "primary_measurement_acquisition_status": "passed",
+    "status": "degraded"
+  },
+  "programme_scope": "England",
+  "public_release_summary_sha256": "3f3afb115a881874d5ca306b559697c469f2f54d9e24f768c2a01e00f61be285",
+  "public_wording": "Acquisition status distinguishes primary monitoring evidence from mandatory contextual sources. A degraded context harvest may support a clearly labelled data-availability release, but not an environmental episode, source, compliance, exposure or health finding. No England-wide current environmental assessment is published because the governed monitoring coverage and freshness gate was not met. No fresh eligible episode was available for corroboration. Episode-level convergence was not applicable; configured join readiness is reported separately.",
+  "run_cadence": "weekly",
+  "scientific_claim_publication_allowed": false,
+  "scientific_episode_release": {
+    "assessment_status": "not_assessable_incomplete_england_coverage",
+    "blockers": [
+      "No selected primary monitoring site met the freshness gate.",
+      "A zero processing count must not be represented as a completed zero-event assessment."
+    ],
+    "missing_dimensions": [],
+    "passed": false,
+    "screening_evaluable": false,
+    "screening_event_count": 0,
+    "status": "not_applicable_no_evaluable_screen"
+  },
+  "social_publication_allowed": true,
+  "source_attribution_allowed": false,
+  "status": "aq26_public_release_status",
+  "website_publication_allowed": true
+}

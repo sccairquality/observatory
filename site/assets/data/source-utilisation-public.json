@@ -2,12 +2,20 @@
   "purpose": "Single source of truth generated from the complete API/source registry. Disabled archives, credentials, connectivity, metadata, downloaded records, schema validation, quality validation and production usability remain distinct.",
   "sources": [
     {
-      "collector_status": "Production usable within stated limitations",
+      "collector_status": "Failed",
       "credential_status": "not_required",
-      "next_action": "Use only within documented scientific and claim boundaries.",
-      "records_or_targets": 237,
+      "next_action": "Repair and retest the collector before use.",
+      "records_or_targets": 0,
       "role": "ground_measurement",
       "source": "Defra UK-AIR Sensor Observation Service"
+    },
+    {
+      "collector_status": "Not configured",
+      "credential_status": "not_required",
+      "next_action": "Implement only after authority, licence and scientific utility review.",
+      "records_or_targets": 0,
+      "role": "ground_measurement",
+      "source": "Defra UK-AIR official annual CSV continuity"
     },
     {
       "collector_status": "Metadata/index only",
@@ -21,7 +29,7 @@
       "collector_status": "Quality checks passed; target linkage pending",
       "credential_status": "not_required",
       "next_action": "Complete comparator, meteorology and competing-source validation.",
-      "records_or_targets": 872,
+      "records_or_targets": 800,
       "role": "monitoring_context_only",
       "source": "Imperial College London LAQN API"
     },
@@ -29,7 +37,7 @@
       "collector_status": "Records downloaded; validation pending",
       "credential_status": "not_required",
       "next_action": "Validate schema, units, time basis, quality flags and lineage.",
-      "records_or_targets": 22467,
+      "records_or_targets": 22471,
       "role": "official_source_candidate",
       "source": "Environment Agency Public Register"
     },
@@ -117,7 +125,7 @@
       "collector_status": "Metadata/index only",
       "credential_status": "present",
       "next_action": "Harvest and validate underlying records; metadata is not measurement evidence.",
-      "records_or_targets": 23,
+      "records_or_targets": 30,
       "role": "satellite_catalogue",
       "source": "NASA Earthdata Common Metadata Repository"
     },
@@ -125,7 +133,7 @@
       "collector_status": "Records downloaded; validation pending",
       "credential_status": "present",
       "next_action": "Validate schema, units, time basis, quality flags and lineage.",
-      "records_or_targets": 225,
+      "records_or_targets": 227,
       "role": "low_cost_sensor_network",
       "source": "PurpleAir API"
     },
@@ -341,7 +349,7 @@
       "collector_status": "Records downloaded; validation pending",
       "credential_status": "present",
       "next_action": "Validate schema, units, time basis, quality flags and lineage.",
-      "records_or_targets": 240,
+      "records_or_targets": 94,
       "role": "wildfire_and_burning_confounder",
       "source": "NASA FIRMS VIIRS and MODIS active fire data"
     },

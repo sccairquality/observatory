@@ -69,13 +69,13 @@
       "candidate_source_available": true,
       "candidate_sources": [
         {
-          "actual_stage": "quality_validated",
-          "candidate_input_usable": true,
+          "actual_stage": "failed",
+          "candidate_input_usable": false,
           "id": "uk_air_sos_current_particle",
           "minimum_stage": "quality_validated",
-          "operational_records_available": true,
-          "quality_validated": true,
-          "record_count": 237,
+          "operational_records_available": false,
+          "quality_validated": false,
+          "record_count": 0,
           "registered_in_run_catalogue": true
         },
         {
@@ -85,7 +85,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 872,
+          "record_count": 800,
           "registered_in_run_catalogue": true
         }
       ],
@@ -104,13 +104,13 @@
       "candidate_source_available": true,
       "candidate_sources": [
         {
-          "actual_stage": "quality_validated",
-          "candidate_input_usable": true,
+          "actual_stage": "failed",
+          "candidate_input_usable": false,
           "id": "uk_air_sos_current_particle",
           "minimum_stage": "quality_validated",
-          "operational_records_available": true,
-          "quality_validated": true,
-          "record_count": 237,
+          "operational_records_available": false,
+          "quality_validated": false,
+          "record_count": 0,
           "registered_in_run_catalogue": true
         },
         {
@@ -130,7 +130,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 872,
+          "record_count": 800,
           "registered_in_run_catalogue": true
         },
         {
@@ -270,7 +270,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 240,
+          "record_count": 94,
           "registered_in_run_catalogue": true
         },
         {
@@ -290,7 +290,7 @@
           "minimum_stage": "metadata_only",
           "operational_records_available": false,
           "quality_validated": false,
-          "record_count": 23,
+          "record_count": 30,
           "registered_in_run_catalogue": true
         }
       ],
@@ -315,7 +315,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 22467,
+          "record_count": 22471,
           "registered_in_run_catalogue": true
         },
         {
@@ -400,7 +400,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 240,
+          "record_count": 94,
           "registered_in_run_catalogue": true
         },
         {
@@ -469,13 +469,13 @@
       "candidate_source_available": true,
       "candidate_sources": [
         {
-          "actual_stage": "quality_validated",
-          "candidate_input_usable": true,
+          "actual_stage": "failed",
+          "candidate_input_usable": false,
           "id": "uk_air_sos_current_particle",
           "minimum_stage": "quality_validated",
-          "operational_records_available": true,
-          "quality_validated": true,
-          "record_count": 237,
+          "operational_records_available": false,
+          "quality_validated": false,
+          "record_count": 0,
           "registered_in_run_catalogue": true
         },
         {
@@ -485,7 +485,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 872,
+          "record_count": 800,
           "registered_in_run_catalogue": true
         }
       ],
@@ -504,13 +504,13 @@
       "candidate_source_available": true,
       "candidate_sources": [
         {
-          "actual_stage": "quality_validated",
-          "candidate_input_usable": true,
+          "actual_stage": "failed",
+          "candidate_input_usable": false,
           "id": "uk_air_sos_current_particle",
           "minimum_stage": "quality_validated",
-          "operational_records_available": true,
-          "quality_validated": true,
-          "record_count": 237,
+          "operational_records_available": false,
+          "quality_validated": false,
+          "record_count": 0,
           "registered_in_run_catalogue": true
         },
         {
@@ -520,7 +520,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 872,
+          "record_count": 800,
           "registered_in_run_catalogue": true
         },
         {
@@ -530,7 +530,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 22467,
+          "record_count": 22471,
           "registered_in_run_catalogue": true
         },
         {
@@ -550,7 +550,7 @@
           "minimum_stage": "metadata_only",
           "operational_records_available": false,
           "quality_validated": false,
-          "record_count": 23,
+          "record_count": 30,
           "registered_in_run_catalogue": true
         }
       ],
@@ -581,6 +581,7 @@
       "has_joined_records": false,
       "id": "facility_operator",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "company_number",
@@ -597,7 +598,7 @@
           "candidate_input_usable": true,
           "id": "environment_agency_public_register",
           "minimum_stage": "records_downloaded",
-          "record_count": 22467
+          "record_count": 22471
         },
         {
           "actual_stage": "credential_present",
@@ -625,6 +626,7 @@
       "has_joined_records": false,
       "id": "facility_permit",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "permit_number",
@@ -640,7 +642,7 @@
           "candidate_input_usable": true,
           "id": "environment_agency_public_register",
           "minimum_stage": "records_downloaded",
-          "record_count": 22467
+          "record_count": 22471
         },
         {
           "actual_stage": "not_configured",
@@ -686,6 +688,7 @@
       "has_joined_records": false,
       "id": "monitor_facility_spatial",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": 0,
       "keys": [
         "latitude",
@@ -697,11 +700,11 @@
       "right": "facility",
       "sources": [
         {
-          "actual_stage": "quality_validated",
-          "candidate_input_usable": true,
+          "actual_stage": "failed",
+          "candidate_input_usable": false,
           "id": "uk_air_sos_current_particle",
           "minimum_stage": "quality_validated",
-          "record_count": 237
+          "record_count": 0
         },
         {
           "actual_stage": "metadata_only",
@@ -715,7 +718,7 @@
           "candidate_input_usable": true,
           "id": "laqn_imperial",
           "minimum_stage": "records_downloaded",
-          "record_count": 872
+          "record_count": 800
         },
         {
           "actual_stage": "metadata_only",
@@ -736,12 +739,12 @@
           "candidate_input_usable": true,
           "id": "purpleair",
           "minimum_stage": "records_downloaded",
-          "record_count": 225
+          "record_count": 227
         }
       ],
       "status": "candidate_inputs_available",
       "unmatched_left_row_count": 0,
-      "usable_source_count": 3,
+      "usable_source_count": 2,
       "validated_join": false,
       "validation": "coordinates_and_station_role_required",
       "validation_stage": "coordinate_geometry_join_validated_source_relationship_not_inferred"
@@ -762,6 +765,7 @@
       "has_joined_records": false,
       "id": "observation_meteorology_temporal",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": 0,
       "keys": [
         "timestamp_utc"
@@ -816,6 +820,7 @@
       "has_joined_records": false,
       "id": "observation_traffic",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "timestamp_utc",
@@ -864,6 +869,7 @@
       "has_joined_records": false,
       "id": "observation_fire",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": 0,
       "keys": [
         "timestamp_utc",
@@ -880,14 +886,14 @@
           "candidate_input_usable": true,
           "id": "nasa_firms",
           "minimum_stage": "records_downloaded",
-          "record_count": 240
+          "record_count": 94
         },
         {
           "actual_stage": "metadata_only",
           "candidate_input_usable": true,
           "id": "nasa_earthdata_cmr",
           "minimum_stage": "metadata_only",
-          "record_count": 23
+          "record_count": 30
         },
         {
           "actual_stage": "metadata_only",
@@ -918,6 +924,7 @@
       "has_joined_records": false,
       "id": "observation_regional_background",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": 0,
       "keys": [
         "pollutant",
@@ -929,11 +936,11 @@
       "right": "monitor",
       "sources": [
         {
-          "actual_stage": "quality_validated",
-          "candidate_input_usable": true,
+          "actual_stage": "failed",
+          "candidate_input_usable": false,
           "id": "uk_air_sos_current_particle",
           "minimum_stage": "quality_validated",
-          "record_count": 237
+          "record_count": 0
         },
         {
           "actual_stage": "metadata_only",
@@ -947,7 +954,7 @@
           "candidate_input_usable": true,
           "id": "laqn_imperial",
           "minimum_stage": "records_downloaded",
-          "record_count": 872
+          "record_count": 800
         },
         {
           "actual_stage": "metadata_only",
@@ -980,7 +987,7 @@
       ],
       "status": "candidate_inputs_available",
       "unmatched_left_row_count": 0,
-      "usable_source_count": 3,
+      "usable_source_count": 2,
       "validated_join": false,
       "validation": "method_units_and_averaging_period_must_match",
       "validation_stage": "role_method_unit_period_alignment_checked"
@@ -996,6 +1003,7 @@
       "has_joined_records": false,
       "id": "facility_emissions",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "permit_number",
@@ -1027,7 +1035,7 @@
           "candidate_input_usable": true,
           "id": "environment_agency_public_register",
           "minimum_stage": "records_downloaded",
-          "record_count": 22467
+          "record_count": 22471
         },
         {
           "actual_stage": "not_configured",
@@ -1055,6 +1063,7 @@
       "has_joined_records": false,
       "id": "facility_planning",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "application_reference",
@@ -1099,6 +1108,7 @@
       "has_joined_records": false,
       "id": "receptor_population",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "latitude",
@@ -1178,6 +1188,7 @@
       "has_joined_records": false,
       "id": "aggregate_health_context",
       "join_applicable": false,
+      "join_executed": false,
       "joined_row_count": null,
       "keys": [
         "official_geography_code",

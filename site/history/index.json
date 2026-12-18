@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-16T19:45:31+00:00",
+  "generated_at_utc": "2026-12-18T07:53:35+00:00",
   "months": {
     "2026-08": [
       "2026-08-30"
@@ -36,6 +36,19 @@
       "2026-10-04"
     ],
     "2026-11": [
+      "2026-11-30",
+      "2026-11-29",
+      "2026-11-28",
+      "2026-11-27",
+      "2026-11-26",
+      "2026-11-25",
+      "2026-11-24",
+      "2026-11-23",
+      "2026-11-22",
+      "2026-11-20",
+      "2026-11-19",
+      "2026-11-18",
+      "2026-11-17",
       "2026-11-16",
       "2026-11-14",
       "2026-11-13",
@@ -45,10 +58,459 @@
       "2026-11-03",
       "2026-11-02",
       "2026-11-01"
+    ],
+    "2026-12": [
+      "2026-12-17",
+      "2026-12-16",
+      "2026-12-15",
+      "2026-12-08",
+      "2026-12-07",
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04",
+      "2026-12-03",
+      "2026-12-02"
     ]
   },
-  "release_count": 37,
+  "release_count": 60,
   "releases": [
+    {
+      "release_date": "2026-12-17",
+      "run_mode": "weekly",
+      "source_commit_sha": "4ced6b0e19162086c89c0b99d104f5baaac234f2",
+      "source_run_id": "50031252465",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
+        "measurement_publication_ready": null,
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-16",
+      "run_mode": "daily",
+      "source_commit_sha": "a311243f29b892f1d3a6483839205235fe720463",
+      "source_run_id": "49717243338",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
+        "measurement_publication_ready": null,
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-15",
+      "run_mode": "weekly",
+      "source_commit_sha": "8e85cbd839c44b5d0dd433c0332d11241aef54c9",
+      "source_run_id": "49604333826",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
+        "measurement_publication_ready": null,
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-08",
+      "run_mode": "daily",
+      "source_commit_sha": "62e00d34340c59b61da7387fbc54bb6241862950",
+      "source_run_id": "48164441769",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-07",
+      "run_mode": "weekly",
+      "source_commit_sha": "62e00d34340c59b61da7387fbc54bb6241862950",
+      "source_run_id": "47938611502",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": false,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-06",
+      "run_mode": "daily",
+      "source_commit_sha": "62e00d34340c59b61da7387fbc54bb6241862950",
+      "source_run_id": "47681754302",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 125,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-05",
+      "run_mode": "daily",
+      "source_commit_sha": "62e00d34340c59b61da7387fbc54bb6241862950",
+      "source_run_id": "47550986406",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-04",
+      "run_mode": "daily",
+      "source_commit_sha": "62e00d34340c59b61da7387fbc54bb6241862950",
+      "source_run_id": "47392733829",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-03",
+      "run_mode": "daily",
+      "source_commit_sha": "62e00d34340c59b61da7387fbc54bb6241862950",
+      "source_run_id": "47097473082",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-02",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "46828421084",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-30",
+      "run_mode": "weekly",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "46528616020",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 128,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-29",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "46291964862",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 123,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-28",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "46171057714",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 124,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-27",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "46053435462",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": false,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-26",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "45880229499",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 125,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-25",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "45683437944",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 128,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-24",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "45477825194",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 126,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-23",
+      "run_mode": "weekly",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "45269429241",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-22",
+      "run_mode": "daily",
+      "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+      "source_run_id": "45047842361",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 125,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-20",
+      "run_mode": "daily",
+      "source_commit_sha": "d14a8e1e402b1364800d7ef3f1f60a7833c1df7c",
+      "source_run_id": "44786838457",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 128,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-19",
+      "run_mode": "daily",
+      "source_commit_sha": "d14a8e1e402b1364800d7ef3f1f60a7833c1df7c",
+      "source_run_id": "44586055259",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-18",
+      "run_mode": "daily",
+      "source_commit_sha": "d14a8e1e402b1364800d7ef3f1f60a7833c1df7c",
+      "source_run_id": "44365572518",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-11-17",
+      "run_mode": "daily",
+      "source_commit_sha": "d14a8e1e402b1364800d7ef3f1f60a7833c1df7c",
+      "source_run_id": "44149267216",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 125,
+        "live_release_ready": true,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
     {
       "release_date": "2026-11-16",
       "run_mode": "weekly",
@@ -56,12 +518,16 @@
       "source_run_id": "43941162536",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 124,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -71,12 +537,16 @@
       "source_run_id": "43612174847",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 117,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -86,12 +556,16 @@
       "source_run_id": "43470535991",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 116,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -101,12 +575,16 @@
       "source_run_id": "43065128684",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 103,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -116,12 +594,16 @@
       "source_run_id": "42860842016",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 100,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -131,12 +613,16 @@
       "source_run_id": "42690738894",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -146,12 +632,16 @@
       "source_run_id": "41680439969",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -161,12 +651,16 @@
       "source_run_id": "41510407804",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -176,12 +670,16 @@
       "source_run_id": "41324179512",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -191,12 +689,16 @@
       "source_run_id": "41085313786",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -206,12 +708,16 @@
       "source_run_id": "40908420438",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 128,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -221,12 +727,16 @@
       "source_run_id": "39611251778",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
       }
     },
     {
@@ -236,12 +746,16 @@
       "source_run_id": "39279584721",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
       }
     },
     {
@@ -251,12 +765,16 @@
       "source_run_id": "39128016020",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
       }
     },
     {
@@ -266,12 +784,16 @@
       "source_run_id": "39031564498",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
       }
     },
     {
@@ -281,12 +803,16 @@
       "source_run_id": "38906485823",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -296,12 +822,16 @@
       "source_run_id": "38742734693",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -311,12 +841,16 @@
       "source_run_id": "38537517610",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -326,12 +860,16 @@
       "source_run_id": "38370415645",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -341,12 +879,16 @@
       "source_run_id": "38285300914",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -356,12 +898,16 @@
       "source_run_id": "38125074179",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 128,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -371,12 +917,16 @@
       "source_run_id": "38038065283",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -386,12 +936,16 @@
       "source_run_id": "37905680862",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 127,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -401,12 +955,16 @@
       "source_run_id": "37750630735",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 132,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -416,12 +974,16 @@
       "source_run_id": "37594564083",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -431,12 +993,16 @@
       "source_run_id": "37436763405",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -446,12 +1012,16 @@
       "source_run_id": "37350634159",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 131,
+        "live_release_ready": true,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -461,12 +1031,16 @@
       "source_run_id": "37219014106",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 131,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -476,12 +1050,16 @@
       "source_run_id": "36690361329",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
       }
     },
     {
@@ -491,12 +1069,16 @@
       "source_run_id": "36543263167",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 0,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 0,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 0,
+        "website_publication_allowed": true
       }
     },
     {
@@ -506,12 +1088,16 @@
       "source_run_id": "35199948897",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -521,12 +1107,16 @@
       "source_run_id": "35074041893",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 128,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -536,12 +1126,16 @@
       "source_run_id": "34947383411",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 130,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -551,12 +1145,16 @@
       "source_run_id": "34879885394",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -566,12 +1164,16 @@
       "source_run_id": "34759485724",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 132,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -581,12 +1183,16 @@
       "source_run_id": "34600962337",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 124,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
       }
     },
     {
@@ -596,12 +1202,16 @@
       "source_run_id": "33308079885",
       "summary": {
         "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
         "episode_investigation_ready": null,
-        "fresh_physical_site_count": null,
-        "live_release_ready": null,
+        "fresh_physical_site_count": 131,
+        "live_release_ready": false,
         "measurement_publication_ready": null,
-        "physical_site_count": null,
-        "timeseries_count": null
+        "physical_site_count": 134,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 239,
+        "website_publication_allowed": true
       }
     }
   ],
@@ -664,7 +1274,38 @@
       "2026-11-09"
     ],
     "2026-W47": [
+      "2026-11-22",
+      "2026-11-20",
+      "2026-11-19",
+      "2026-11-18",
+      "2026-11-17",
       "2026-11-16"
+    ],
+    "2026-W48": [
+      "2026-11-29",
+      "2026-11-28",
+      "2026-11-27",
+      "2026-11-26",
+      "2026-11-25",
+      "2026-11-24",
+      "2026-11-23"
+    ],
+    "2026-W49": [
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04",
+      "2026-12-03",
+      "2026-12-02",
+      "2026-11-30"
+    ],
+    "2026-W50": [
+      "2026-12-08",
+      "2026-12-07"
+    ],
+    "2026-W51": [
+      "2026-12-17",
+      "2026-12-16",
+      "2026-12-15"
     ]
   }
 }

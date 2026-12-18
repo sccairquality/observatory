@@ -2,11 +2,11 @@
 
 ## Academic and scientific appraisal dossier
 
-Generated: 2026-11-16T19:42:23+00:00
+Generated: 2026-12-17T10:33:47+00:00
 
 ### Abstract
 
-This dossier presents a reproducible descriptive review of official England air-quality monitoring data for 2026-10-17 to 2026-11-15. The accepted review identified 179 active AURN sites, with 146/150 configured pollutant-monitor stations reporting across 9/9 English regions. The analysis retained 9,752 valid pollutant-day observations at 94.5% configured-stream completeness.
+This dossier presents a reproducible descriptive review of official England air-quality monitoring data for 2026-11-17 to 2026-12-16. The accepted review identified 184 active AURN sites, with 150/154 configured pollutant-monitor stations reporting across 9/9 English regions. The analysis retained 10,049 valid pollutant-day observations at 96.4% configured-stream completeness.
 
 ### Research scope
 
@@ -18,13 +18,13 @@ The dossier includes the public methods and coverage standard, scientific assura
 
 ### Headline descriptive results
 
-- Active English AURN sites discovered: 179
-- Configured pollutant-monitor stations reporting: 146/150
+- Active English AURN sites discovered: 184
+- Configured pollutant-monitor stations reporting: 150/154
 - English regions represented: 9/9
-- Valid pollutant-day observations: 9,752
-- Unique station-days: 4,253
-- Configured-stream completeness: 94.5%
-- Contextual reference-value pollutant-day observations retained for follow-up: 1,797
+- Valid pollutant-day observations: 10,049
+- Unique station-days: 4,431
+- Configured-stream completeness: 96.4%
+- Contextual reference-value pollutant-day observations retained for follow-up: 1,362
 - England network coverage gate: pass
 - Scientific release state: not_applicable_no_screening_events
 
@@ -38,4 +38,4 @@ The submission manifest records the SHA-256 checksum and byte size of every incl
 
 ### Suggested citation
 
-This Air Quality Project. England Air-Quality Evidence Observatory: academic and scientific appraisal dossier, generated 2026-11-16. SCC Nexus / This Air Quality Project. Descriptive monitoring evidence; no external endorsement claimed.
+This Air Quality Project. England Air-Quality Evidence Observatory: academic and scientific appraisal dossier, generated 2026-12-17. SCC Nexus / This Air Quality Project. Descriptive monitoring evidence; no external endorsement claimed.

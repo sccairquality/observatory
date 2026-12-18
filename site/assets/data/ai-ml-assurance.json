@@ -1,5 +1,5 @@
 {
-  "assurance_sha256": "70799d03251d18e3794eb552ba4862fd2dbcf1739261fa1151cea512b955015d",
+  "assurance_sha256": "62c318cdf8ef12304e3de4d76cc3586ede3ffd8e6c4a21e4483693c2fd449792",
   "claim_boundary": "AI or ML may assist retrieval, triage and drafting only under frozen evidence, deterministic checks and human review. It cannot establish source contribution, causation, compliance, exposure, safety or health effects.",
   "code_manifest": [
     {
@@ -37,23 +37,23 @@
   "evidence_state": {
     "assessment_status": "not_assessable_incomplete_england_coverage",
     "configured_join_count": 11,
-    "fresh_site_count": 124,
+    "fresh_site_count": 8,
     "freshness_diagnostic": {
       "claim_boundary": "This diagnostic concerns data recency and provider/network timing only. It does not describe air quality, source contribution, compliance, exposure or health risk.",
-      "fresh_reporting_site_count": 124,
+      "fresh_reporting_site_count": 8,
       "freshness_threshold_hours": 4.0,
-      "interpretation": "At least one reporting site met the configured freshness threshold.",
-      "lag_pattern": "freshness_gate_met",
-      "median_reporting_age_hours": 0.655,
-      "newest_reporting_age_hours": 0.655,
+      "interpretation": "Some reporting sites met the freshness threshold and others did not.",
+      "lag_pattern": "mixed_fresh_and_stale_sites",
+      "median_reporting_age_hours": 2.511,
+      "newest_reporting_age_hours": 1.511,
       "no_numeric_data_site_count": 9,
-      "oldest_reporting_age_hours": 2.655,
-      "reporting_site_count": 124,
-      "similar_timestamp_cluster_share": 0.984,
-      "stale_reporting_site_count": 0,
-      "status": "fresh_reporting_available"
+      "oldest_reporting_age_hours": 5.511,
+      "reporting_site_count": 9,
+      "similar_timestamp_cluster_share": 0.444,
+      "stale_reporting_site_count": 1,
+      "status": "partial_freshness"
     },
-    "identified_site_count": 133,
+    "identified_site_count": 18,
     "quality_validated_gap_dimensions": [
       "official_meteorology",
       "traffic_activity",
@@ -62,40 +62,40 @@
       "regulatory_and_operational_context",
       "competing_source_assessment"
     ],
-    "reporting_site_count": 124,
-    "source_universe_count": 65
+    "reporting_site_count": 9,
+    "source_universe_count": 66
   },
-  "generated_at_utc": "2026-11-16T19:41:55+00:00",
+  "generated_at_utc": "2026-12-17T10:33:26+00:00",
   "input_manifest": [
     {
       "path": "api/public_release_summary.json",
       "present": true,
-      "sha256": "fbd3e310196c44a631543853a9fe37cb07a24c3b2db104348050af21a62d4268",
-      "size_bytes": 17535
+      "sha256": "4376eec41862b2fed20ae0d6a90b7a6cd59114a7c7c4c4616b5cbaf91ff3f8df",
+      "size_bytes": 17995
     },
     {
       "path": "primary_ground/monitoring_site_availability.json",
       "present": true,
-      "sha256": "89aa0ce7b94ae0e98de4842792cf474b73d1634189348134a054d1741fcb015d",
-      "size_bytes": 129887
+      "sha256": "185bd243ff06266d22216a077e7d72636baadefa1a82e2fa3718ce5a4ef238e9",
+      "size_bytes": 17464
     },
     {
       "path": "scc/source-universe.json",
       "present": true,
-      "sha256": "53665fb974be0d72efc6e94bcb0c2881b0d6f8dcb396ba6feff400ffed8bae40",
-      "size_bytes": 119195
+      "sha256": "23f009b3ae734540dfd221568e002791fb8e4db2e336fd7beaeb5e57d591961c",
+      "size_bytes": 120254
     },
     {
       "path": "scc/cross-reference-register.json",
       "present": true,
-      "sha256": "f3639d459e11b376bd75107d67220b108c59d0d9ffe436b51d5122d009c08e69",
-      "size_bytes": 42012
+      "sha256": "19420f98cdadb2921ded8b966a1220f9488027a93b90c25292f58221a74c7b3c",
+      "size_bytes": 41945
     },
     {
       "path": "scientific/forensic_communication_dossier.json",
       "present": true,
-      "sha256": "3373a2f7da5ddd44c64e2d9daf5e301d737dc24ddd89d02f45e0320bcada7797",
-      "size_bytes": 7672
+      "sha256": "ad6025bb13d872c907c69fc5070947ef272ceb5eafbc91d4b706fd9802f762dd",
+      "size_bytes": 7810
     }
   ],
   "permitted_ai_ml_roles": [

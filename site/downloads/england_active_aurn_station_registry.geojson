@@ -514,6 +514,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.014662,
+          53.465058
+        ]
+      },
+      "properties": {
+        "uka_id": "UKA01188",
+        "site_id": "LVPP",
+        "name": "Liverpool A5036 Princess Way",
+        "region": "North West",
+        "environment_type": "Urban Traffic",
+        "target_pollutants": [
+          "PM2.5"
+        ],
+        "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01188"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.844333,
           53.34633
         ]
@@ -781,7 +802,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.598262,
+          -2.598261,
           53.416231
         ]
       },
@@ -1180,7 +1201,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.323872,
+          -1.323871,
           53.436248
         ]
       },
@@ -1279,7 +1300,7 @@
         "site_id": "SHE",
         "name": "Sheffield Tinsley",
         "region": "Yorkshire and the Humber",
-        "environment_type": "Urban Background",
+        "environment_type": "Urban Industrial",
         "target_pollutants": [
           "PM2.5",
           "PM10",
@@ -1581,7 +1602,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.208302,
+          -1.208301,
           53.145302
         ]
       },
@@ -2276,8 +2297,7 @@
         "region": "East of England",
         "environment_type": "Urban Background",
         "target_pollutants": [
-          "PM2.5",
-          "PM10"
+          "PM2.5"
         ],
         "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01115"
       }
@@ -2645,8 +2665,7 @@
         "region": "London",
         "environment_type": "Urban Traffic",
         "target_pollutants": [
-          "PM2.5",
-          "PM10"
+          "PM2.5"
         ],
         "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01119"
       }
@@ -3010,7 +3029,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.217105,
+          -1.436617,
+          51.149616
+        ]
+      },
+      "properties": {
+        "uka_id": "UKA01189",
+        "site_id": "CBOF",
+        "name": "Chilbolton Observatory Field",
+        "region": "South East",
+        "environment_type": "Rural Background",
+        "target_pollutants": [],
+        "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.217104,
           51.101421
         ]
       },
@@ -3055,6 +3093,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.38014,
+          50.972011
+        ]
+      },
+      "properties": {
+        "uka_id": "UKA01185",
+        "site_id": "EACR",
+        "name": "Eastleigh Cox Row Playground",
+        "region": "South East",
+        "environment_type": "Urban Background",
+        "target_pollutants": [
+          "PM2.5",
+          "PM10"
+        ],
+        "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.764982,
           51.307583
         ]
@@ -3077,7 +3137,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.586997,
+          0.586996,
           50.858837
         ]
       },
@@ -3610,8 +3670,7 @@
         "region": "South West",
         "environment_type": "Urban Background",
         "target_pollutants": [
-          "PM2.5",
-          "PM10"
+          "PM2.5"
         ],
         "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01116"
       }
@@ -3861,6 +3920,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.784758,
+          50.336558
+        ]
+      },
+      "properties": {
+        "uka_id": "UKA01186",
+        "site_id": "SAEH",
+        "name": "St Austell East Hill",
+        "region": "South West",
+        "environment_type": "Urban Background",
+        "target_pollutants": [
+          "PM2.5",
+          "PM10"
+        ],
+        "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.765678,
           51.558061
         ]
@@ -3877,6 +3958,28 @@
           "NO2"
         ],
         "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA00650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.522909,
+          50.470538
+        ]
+      },
+      "properties": {
+        "uka_id": "UKA01187",
+        "site_id": "TOBP",
+        "name": "Torbay Brewery Park",
+        "region": "South West",
+        "environment_type": "Urban Background",
+        "target_pollutants": [
+          "PM2.5",
+          "PM10"
+        ],
+        "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01187"
       }
     },
     {

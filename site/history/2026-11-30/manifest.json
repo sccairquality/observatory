@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "bytes": 1831,
+      "path": "assets/data/api_release_gate.json",
+      "sha256": "d4f25d9dfb9710765649fbfe3eca55efe76e400354fc6cd861136a975aa5e2da"
+    },
+    {
+      "bytes": 7211,
+      "path": "assets/data/current-observatory-status.json",
+      "sha256": "f0afc4eca618505f1f5c9068fd2f1b091dc323cd512647206465490fdc99fa20"
+    },
+    {
+      "bytes": 1111576,
+      "path": "assets/data/england_30_day_evidence_review.json",
+      "sha256": "7d0b537e44493cca1d524a95516347e8f3fbe6a918d50b3aedde2b17ed9e28ca"
+    },
+    {
+      "bytes": 2692,
+      "path": "assets/data/public-release-status.json",
+      "sha256": "f5297e100d052bb27dbd76874a2bd3870b4ac0b1a7420b2246a7666210a2332e"
+    },
+    {
+      "bytes": 18001,
+      "path": "assets/data/public-release-summary.json",
+      "sha256": "e88e1908513456e2c8dadeab8590df50475940e53bd535969ec01f37d5ddc468"
+    },
+    {
+      "bytes": 43634,
+      "path": "current-data.html",
+      "sha256": "d1b8ac4699f5c266f0996fbb3f95ee6769269ee741d117f3611080379ccfa0d1"
+    },
+    {
+      "bytes": 3536240,
+      "path": "downloads/england_30_day_daily_evidence.csv",
+      "sha256": "fd633d76e1ad80fb33b7c5a1c7e6fc8fb85d20fbbf3b59a6e6615fddd03bce4a"
+    },
+    {
+      "bytes": 1690,
+      "path": "downloads/england_review_data_dictionary.json",
+      "sha256": "c87ec838b00395c09176a99a4964cdec46c4acf82f6035b8dc70d3816729cbdb"
+    },
+    {
+      "bytes": 21013,
+      "path": "overall-report.html",
+      "sha256": "0952236a46519da32ff3cd7bc5024f5cc0bb4c6153a6251d7f515f429e9cfb12"
+    },
+    {
+      "bytes": 23122,
+      "path": "readiness.html",
+      "sha256": "87f9529362d4419ab1b15b81758359c71fb52151efb56a1694ea49cdf46f483f"
+    },
+    {
+      "bytes": 68220,
+      "path": "scientific-review.html",
+      "sha256": "e33c37d676e4e2d8036e9c4f2f7da0b6290356f14a1d4b13a3f11608c9d1641f"
+    },
+    {
+      "bytes": 60106,
+      "path": "weekly-report.html",
+      "sha256": "cb733c501a14a0dd77e57211c6a9c0a173cea75af6519170ac577a5b59dfd4fd"
+    }
+  ],
+  "generated_at_utc": "2026-11-30T22:43:22+00:00",
+  "release_date": "2026-11-30",
+  "run_mode": "weekly",
+  "schema": "aq26_public_history_snapshot_v1",
+  "scientific_boundary": "This folder preserves the public evidence state released on the stated date. It is a historical record, not a new source-attribution, health or compliance finding.",
+  "source_commit_sha": "8d035a5d9d916e3a4a57b4e8b0e3f781257afc58",
+  "source_run_id": "46528616020",
+  "summary": {
+    "contextual_convergence_ready": null,
+    "data_availability_publication_allowed": true,
+    "england_wide_current_assessment_allowed": false,
+    "episode_investigation_ready": null,
+    "fresh_physical_site_count": 128,
+    "live_release_ready": true,
+    "measurement_publication_ready": null,
+    "physical_site_count": 133,
+    "scientific_claim_publication_allowed": false,
+    "timeseries_count": 237,
+    "website_publication_allowed": true
+  }
+}

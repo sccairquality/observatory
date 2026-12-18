@@ -4,22 +4,22 @@
     "P*": "as_supplied",
     "R": "ratified"
   },
-  "annual_files_with_parser_diagnostics": 150,
+  "annual_files_with_parser_diagnostics": 154,
   "errors": [],
   "excluded_unrecognised_status_observations": 0,
-  "generated_at_utc": "2026-11-16T19:41:45.510322+00:00",
+  "generated_at_utc": "2026-12-17T10:33:19.582091+00:00",
   "hour_ending_24_preserved": true,
   "not_assessed_reason": null,
-  "parsed_24_00_pollutant_observations": 99855,
-  "quality_accepted_observations": 2389972,
+  "parsed_24_00_pollutant_observations": 109638,
+  "quality_accepted_observations": 2624969,
   "schema": "aq26_england_time_basis_assurance_v1",
-  "source_24_00_rows": 47850,
+  "source_24_00_rows": 53900,
   "source_calendar_date_preserved": true,
-  "source_numeric_observations": 2389972,
+  "source_numeric_observations": 2624969,
   "status": "pass",
   "status_flag_counts": {
-    "P": 1069302,
-    "R": 1320670
+    "P": 622413,
+    "R": 2002556
   },
   "time_basis": "GMT hour ending; daily aggregation uses the printed source calendar date"
 }

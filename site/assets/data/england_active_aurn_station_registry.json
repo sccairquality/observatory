@@ -566,6 +566,25 @@
     "configured_streams": [
       {
         "pollutant": "PM2.5",
+        "start_date": "2026-11-19"
+      }
+    ],
+    "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01188",
+    "environment_type": "Urban Traffic",
+    "latitude": 53.465058,
+    "longitude": -3.014662,
+    "name": "Liverpool A5036 Princess Way",
+    "region": "North West",
+    "site_id": "LVPP",
+    "target_pollutants": [
+      "PM2.5"
+    ],
+    "uka_id": "UKA01188"
+  },
+  {
+    "configured_streams": [
+      {
+        "pollutant": "PM2.5",
         "start_date": "2008-09-17"
       },
       {
@@ -840,15 +859,15 @@
     "configured_streams": [
       {
         "pollutant": "PM2.5",
-        "start_date": "2026-08-18"
+        "start_date": "2026-12-01"
       },
       {
         "pollutant": "PM10",
-        "start_date": "2026-08-18"
+        "start_date": "2026-12-01"
       },
       {
         "pollutant": "NO2",
-        "start_date": "2026-08-18"
+        "start_date": "2026-12-01"
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01175",
@@ -875,7 +894,7 @@
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01178",
     "environment_type": "Urban Traffic",
     "latitude": 53.416231,
-    "longitude": -2.598262,
+    "longitude": -2.598261,
     "name": "Warrington Toll Bar Road",
     "region": "North West",
     "site_id": "WATB",
@@ -1329,7 +1348,7 @@
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01054",
     "environment_type": "Urban Background",
     "latitude": 53.436248,
-    "longitude": -1.323872,
+    "longitude": -1.323871,
     "name": "Rotherham East Dene",
     "region": "Yorkshire and the Humber",
     "site_id": "ROED",
@@ -1437,7 +1456,7 @@
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA00181",
-    "environment_type": "Urban Background",
+    "environment_type": "Urban Industrial",
     "latitude": 53.41058,
     "longitude": -1.396139,
     "name": "Sheffield Tinsley",
@@ -1789,7 +1808,7 @@
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01050",
     "environment_type": "Urban Background",
     "latitude": 53.145302,
-    "longitude": -1.208302,
+    "longitude": -1.208301,
     "name": "Mansfield Ladybrook",
     "region": "East Midlands",
     "site_id": "MALA",
@@ -2543,10 +2562,6 @@
       {
         "pollutant": "PM2.5",
         "start_date": "2025-10-27"
-      },
-      {
-        "pollutant": "PM10",
-        "start_date": "2025-10-27"
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01115",
@@ -2557,8 +2572,7 @@
     "region": "East of England",
     "site_id": "CAMK",
     "target_pollutants": [
-      "PM2.5",
-      "PM10"
+      "PM2.5"
     ],
     "uka_id": "UKA01115"
   },
@@ -2867,10 +2881,6 @@
       {
         "pollutant": "PM2.5",
         "start_date": "2026-01-08"
-      },
-      {
-        "pollutant": "PM10",
-        "start_date": "2026-01-08"
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01119",
@@ -2881,8 +2891,7 @@
     "region": "London",
     "site_id": "LONC",
     "target_pollutants": [
-      "PM2.5",
-      "PM10"
+      "PM2.5"
     ],
     "uka_id": "UKA01119"
   },
@@ -3219,6 +3228,18 @@
     "uka_id": "UKA00614"
   },
   {
+    "configured_streams": [],
+    "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01189",
+    "environment_type": "Rural Background",
+    "latitude": 51.149616,
+    "longitude": -1.436617,
+    "name": "Chilbolton Observatory Field",
+    "region": "South East",
+    "site_id": "CBOF",
+    "target_pollutants": [],
+    "uka_id": "UKA01189"
+  },
+  {
     "configured_streams": [
       {
         "pollutant": "PM2.5",
@@ -3232,7 +3253,7 @@
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01181",
     "environment_type": "Urban Background",
     "latitude": 51.101421,
-    "longitude": -0.217105,
+    "longitude": -0.217104,
     "name": "Crawley Bewbush",
     "region": "South East",
     "site_id": "CRBE",
@@ -3275,6 +3296,30 @@
     "configured_streams": [
       {
         "pollutant": "PM2.5",
+        "start_date": "2026-11-09"
+      },
+      {
+        "pollutant": "PM10",
+        "start_date": "2026-11-09"
+      }
+    ],
+    "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01185",
+    "environment_type": "Urban Background",
+    "latitude": 50.972011,
+    "longitude": -1.38014,
+    "name": "Eastleigh Cox Row Playground",
+    "region": "South East",
+    "site_id": "EACR",
+    "target_pollutants": [
+      "PM2.5",
+      "PM10"
+    ],
+    "uka_id": "UKA01185"
+  },
+  {
+    "configured_streams": [
+      {
+        "pollutant": "PM2.5",
         "start_date": "2025-03-26"
       },
       {
@@ -3309,7 +3354,7 @@
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01184",
     "environment_type": "Urban Background",
     "latitude": 50.858837,
-    "longitude": 0.586997,
+    "longitude": 0.586996,
     "name": "Hastings Belmont",
     "region": "South East",
     "site_id": "HASB",
@@ -3855,10 +3900,6 @@
       {
         "pollutant": "PM2.5",
         "start_date": "2025-11-12"
-      },
-      {
-        "pollutant": "PM10",
-        "start_date": "2025-11-12"
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01116",
@@ -3869,8 +3910,7 @@
     "region": "South West",
     "site_id": "BRSP",
     "target_pollutants": [
-      "PM2.5",
-      "PM10"
+      "PM2.5"
     ],
     "uka_id": "UKA01116"
   },
@@ -4135,6 +4175,30 @@
     "configured_streams": [
       {
         "pollutant": "PM2.5",
+        "start_date": "2026-11-12"
+      },
+      {
+        "pollutant": "PM10",
+        "start_date": "2026-11-12"
+      }
+    ],
+    "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01186",
+    "environment_type": "Urban Background",
+    "latitude": 50.336558,
+    "longitude": -4.784758,
+    "name": "St Austell East Hill",
+    "region": "South West",
+    "site_id": "SAEH",
+    "target_pollutants": [
+      "PM2.5",
+      "PM10"
+    ],
+    "uka_id": "UKA01186"
+  },
+  {
+    "configured_streams": [
+      {
+        "pollutant": "PM2.5",
         "start_date": "2022-06-10"
       },
       {
@@ -4159,6 +4223,30 @@
       "NO2"
     ],
     "uka_id": "UKA00650"
+  },
+  {
+    "configured_streams": [
+      {
+        "pollutant": "PM2.5",
+        "start_date": "2026-11-11"
+      },
+      {
+        "pollutant": "PM10",
+        "start_date": "2026-11-11"
+      }
+    ],
+    "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01187",
+    "environment_type": "Urban Background",
+    "latitude": 50.470538,
+    "longitude": -3.522909,
+    "name": "Torbay Brewery Park",
+    "region": "South West",
+    "site_id": "TOBP",
+    "target_pollutants": [
+      "PM2.5",
+      "PM10"
+    ],
+    "uka_id": "UKA01187"
   },
   {
     "configured_streams": [],
