@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T07:53:35+00:00",
+  "generated_at_utc": "2026-12-18T08:09:58+00:00",
   "months": {
     "2026-08": [
       "2026-08-30"
@@ -60,6 +60,7 @@
       "2026-11-01"
     ],
     "2026-12": [
+      "2026-12-18",
       "2026-12-17",
       "2026-12-16",
       "2026-12-15",
@@ -72,13 +73,32 @@
       "2026-12-02"
     ]
   },
-  "release_count": 60,
+  "release_count": 61,
   "releases": [
     {
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-18",
       "run_mode": "weekly",
+      "source_commit_sha": "6b364f8fac830cf699e6a91db4eee236ae41bd60",
+      "source_run_id": "50252988946",
+      "summary": {
+        "contextual_convergence_ready": null,
+        "data_availability_publication_allowed": true,
+        "england_wide_current_assessment_allowed": false,
+        "episode_investigation_ready": null,
+        "fresh_physical_site_count": 129,
+        "live_release_ready": false,
+        "measurement_publication_ready": null,
+        "physical_site_count": 133,
+        "scientific_claim_publication_allowed": false,
+        "timeseries_count": 237,
+        "website_publication_allowed": true
+      }
+    },
+    {
+      "release_date": "2026-12-17",
+      "run_mode": "daily",
       "source_commit_sha": "4ced6b0e19162086c89c0b99d104f5baaac234f2",
-      "source_run_id": "50031252465",
+      "source_run_id": "50093112448",
       "summary": {
         "contextual_convergence_ready": null,
         "data_availability_publication_allowed": true,
@@ -1303,6 +1323,7 @@
       "2026-12-07"
     ],
     "2026-W51": [
+      "2026-12-18",
       "2026-12-17",
       "2026-12-16",
       "2026-12-15"

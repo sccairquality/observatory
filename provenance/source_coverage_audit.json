@@ -1,6 +1,6 @@
 {
   "all_known_sources_considered": true,
-  "bounded_data_availability_release_ready": true,
+  "bounded_data_availability_release_ready": false,
   "catalogue_source_count": 66,
   "claim_boundary": "Coverage and successful access do not establish source attribution, causation, permit breach, exposure, health impact or legal non-compliance.",
   "class_counts": {
@@ -68,22 +68,22 @@
   ],
   "evidence_policy": "Every known stream is retained with an explicit stage and disposition. Credentials, connectivity, metadata, records, validation and production usability are distinct. No missing stream may be silently treated as considered.",
   "failed_sources": [
-    "uk_air_sos_current_particle"
+    "naei"
   ],
-  "fallback_source_used": "laqn_imperial",
-  "generated_at_utc": "2026-12-17T10:31:18+00:00",
+  "fallback_source_used": null,
+  "generated_at_utc": "2026-12-18T08:05:22+00:00",
   "live_release_ready": false,
   "mandatory_source_groups": [
     {
       "alternatives": [
         {
-          "actual_stage": "failed",
+          "actual_stage": "quality_validated",
           "collector_implemented": true,
           "expected_stage": "quality_validated",
           "id": "uk_air_sos_current_particle",
           "name": "Defra UK-AIR Sensor Observation Service",
-          "passed": false,
-          "record_count": 0,
+          "passed": true,
+          "record_count": 237,
           "role": "preferred_england_source"
         },
         {
@@ -93,18 +93,18 @@
           "id": "laqn_imperial",
           "name": "Imperial College London LAQN API",
           "passed": true,
-          "record_count": 800,
+          "record_count": 756,
           "role": "validated_london_continuity_fallback"
         }
       ],
       "claim_boundary": "A validated fallback supports a geographically bounded data-availability release only. It does not make the current evidence England-wide and does not permit attribution, compliance, exposure, health or causal conclusions.",
-      "fallback_active": true,
+      "fallback_active": false,
       "id": "primary_ground_measurement",
       "minimum_passing_sources": 1,
       "passed": true,
-      "passing_source_count": 1,
+      "passing_source_count": 2,
       "preferred_source_id": "uk_air_sos_current_particle",
-      "selected_source_id": "laqn_imperial"
+      "selected_source_id": "uk_air_sos_current_particle"
     }
   ],
   "mandatory_streams": [
@@ -145,13 +145,13 @@
       "secret_status": "not_required"
     },
     {
-      "actual_stage": "metadata_only",
+      "actual_stage": "failed",
       "collector_implemented": true,
       "expected_stage": "metadata_only",
       "id": "naei",
       "name": "National Atmospheric Emissions Inventory",
       "not_applicable": false,
-      "passed": true,
+      "passed": false,
       "record_count": 0,
       "required_for_run": true,
       "secret_status": "not_required"
@@ -236,24 +236,15 @@
       "name": "NASA FIRMS VIIRS and MODIS active fire data",
       "not_applicable": false,
       "passed": true,
-      "record_count": 94,
+      "record_count": 85,
       "required_for_run": true,
       "secret_status": "present"
     }
   ],
   "missing_dispositions": [],
   "observed_source_count": 66,
-  "preferred_source_advisories": [
-    {
-      "actual_stage": "failed",
-      "fallback_source_id": "laqn_imperial",
-      "fallback_stage": "quality_validated",
-      "group_id": "primary_ground_measurement",
-      "id": "uk_air_sos_current_particle",
-      "reason": "preferred source unavailable; validated continuity fallback selected with bounded geography"
-    }
-  ],
-  "preferred_source_degraded": true,
+  "preferred_source_advisories": [],
+  "preferred_source_degraded": false,
   "registered_backlog": [
     "actris_data_portal",
     "air_quality_england",
@@ -301,12 +292,20 @@
     "waste_data_interrogator",
     "whatdotheyknow"
   ],
-  "release_blockers": [],
+  "release_blockers": [
+    {
+      "actual_stage": "failed",
+      "expected_stage": "metadata_only",
+      "id": "naei",
+      "kind": "mandatory_stream",
+      "reason": "mandatory evidence stream has not reached its minimum validated stage"
+    }
+  ],
   "silent_omissions": [],
   "sources": [
     {
       "access": null,
-      "actual_stage": "failed",
+      "actual_stage": "quality_validated",
       "authentication_strategy": "none",
       "authority": "official",
       "cadence": "hourly",
@@ -317,13 +316,13 @@
       "enabled": true,
       "expected_stage": "quality_validated",
       "id": "uk_air_sos_current_particle",
-      "implementation_status": "implemented_collector",
+      "implementation_status": "implemented_records_acquired",
       "jurisdiction": null,
       "licence": "Open Government Licence",
       "name": "Defra UK-AIR Sensor Observation Service",
-      "ok": false,
+      "ok": true,
       "priority": null,
-      "record_count": 0,
+      "record_count": 237,
       "scientific_influence_allowed": null,
       "secret_status": "not_required",
       "source_registers": [
@@ -405,7 +404,7 @@
       "name": "Imperial College London LAQN API",
       "ok": true,
       "priority": 1,
-      "record_count": 800,
+      "record_count": 756,
       "scientific_influence_allowed": null,
       "secret_status": "not_required",
       "source_registers": [
@@ -472,7 +471,7 @@
     },
     {
       "access": null,
-      "actual_stage": "metadata_only",
+      "actual_stage": "failed",
       "authentication_strategy": "none",
       "authority": "official",
       "cadence": "weekly",
@@ -487,7 +486,7 @@
       "jurisdiction": null,
       "licence": null,
       "name": "National Atmospheric Emissions Inventory",
-      "ok": true,
+      "ok": false,
       "priority": null,
       "record_count": 0,
       "scientific_influence_allowed": null,
@@ -1497,7 +1496,7 @@
       "name": "NASA FIRMS VIIRS and MODIS active fire data",
       "ok": true,
       "priority": 1,
-      "record_count": 94,
+      "record_count": 85,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -2104,13 +2103,13 @@
     "archive_disabled": 1,
     "credential_present": 8,
     "failed": 1,
-    "metadata_only": 5,
+    "metadata_only": 4,
     "not_applicable_no_discovered_event": 4,
     "not_configured": 39,
-    "quality_validated": 1,
+    "quality_validated": 2,
     "records_downloaded": 7
   },
-  "status": "bounded_release_ready_with_validated_fallback",
+  "status": "test_environment_ready_with_release_blockers",
   "test_environment_ready": true,
   "undeclared_outputs": []
 }

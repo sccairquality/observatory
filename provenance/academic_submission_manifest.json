@@ -20,22 +20,22 @@
     {
       "bytes": 2781,
       "path": "AQ26_academic_scientific_appraisal.md",
-      "sha256": "85a7cbac0dca5d4a4d9e8050b45c84e19a4348023dc169691b194b91f5cf26e1"
+      "sha256": "acd4a742ba51d33917a832897d7282b1c6e3b05a21ee9d43257d9f3f2417714e"
     },
     {
-      "bytes": 4110,
+      "bytes": 4106,
       "path": "AQ26_academic_scientific_appraisal.pdf",
-      "sha256": "eb9cce4379d7049a303e86c86b4eb75a61ef60e06f51cdbf67b7687b08a90b06"
+      "sha256": "21fbc06d60425df9f165cf6c5901b38a832a3a52b9a2834bc98d1d87063cdc70"
     },
     {
-      "bytes": 7389,
+      "bytes": 7476,
       "path": "communication/aq26-particulate-social-package.json",
-      "sha256": "306e327cade25db72b7de2e928489f2ff08fd2a01586bb7d78b20812619f649e"
+      "sha256": "5bae380835b35de9f4e8fdc349d6628cb601b11994cb8334fbd7c7e06d8492ea"
     },
     {
-      "bytes": 3582182,
+      "bytes": 3583582,
       "path": "data/england_30_day_daily_evidence.csv",
-      "sha256": "e54c3ee830a03715008421515e9cf2968bc9cad8c3ea2594e08351f615e0699f"
+      "sha256": "31e0459ac281d6c23ae7a48607f6b7abd9e2db6df6de2f39adc0e4382fcad395"
     },
     {
       "bytes": 50217,
@@ -73,42 +73,42 @@
       "sha256": "26a11ed1dff0582c4c7392b7871daa72603dede7feeeed89f1c82a65ae0480c5"
     },
     {
-      "bytes": 43461,
+      "bytes": 43504,
       "path": "provenance/cross_reference_audit.json",
-      "sha256": "5855c35d649c38c8285b4669655d411559ab2a387bb33d8fd94763fae132803a"
+      "sha256": "dc115ccf2ab767980401cbc1e69509f4abd08c2622d578cb6f0c883a3dbfc9ff"
     },
     {
       "bytes": 1634,
       "path": "provenance/england_network_coverage_gate.json",
-      "sha256": "d40714063c2a85d76a82eb981bbdcfd9fddbe46cef47f3ab5210ee845e9992e9"
+      "sha256": "bee80b8eeac0793b9beb96e96af01b64c8fb122490a4151b5069cb643e1af625"
     },
     {
-      "bytes": 18951,
+      "bytes": 18509,
       "path": "provenance/public_release_summary.json",
-      "sha256": "72e9bda412be0ebcf36741cefb68fce82caaa6b2b4253859866a64a295305c21"
+      "sha256": "452eeb1de1b0f5eb63c0ef20d15ba5e00a62a0da0f4ebc616e9adae70eb752af"
     },
     {
-      "bytes": 71687,
+      "bytes": 71580,
       "path": "provenance/source_coverage_audit.json",
-      "sha256": "dcf8ee70a8c86c1a1ec7facd9b3ae7b90c7a7670fb07821e0d348fbc7dfe2cf6"
+      "sha256": "cdd8a36af03de68d1a8470cd02e800b42a3e0cdc8f026fcc0c2b7d7a46b83696"
     }
   ],
-  "generated_at_utc": "2026-12-17T10:33:47+00:00",
+  "generated_at_utc": "2026-12-18T08:07:44+00:00",
   "headline_metrics": {
     "active_aurn_sites_discovered": 184,
     "configured_stream_day_completeness_percent": 96.4,
     "configured_target_pollutant_station_count": 154,
-    "period_end": "2026-12-16",
-    "period_start": "2026-11-17",
+    "period_end": "2026-12-17",
+    "period_start": "2026-11-18",
     "regions_reporting": 9,
     "reporting_station_count": 150,
-    "unique_station_days": 4431,
-    "valid_pollutant_day_observations": 10049,
-    "who_context_pollutant_day_observations": 1362
+    "unique_station_days": 4434,
+    "valid_pollutant_day_observations": 10053,
+    "who_context_pollutant_day_observations": 1353
   },
   "review_period": {
-    "end": "2026-12-16",
-    "start": "2026-11-17"
+    "end": "2026-12-17",
+    "start": "2026-11-18"
   },
   "schema": "aq26_academic_submission_pack_v1",
   "scientific_boundary": "Descriptive monitoring and screening evidence only; no source attribution, causation, exposure, health-impact, permit-compliance or regulatory determination.",

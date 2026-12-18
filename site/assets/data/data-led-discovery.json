@@ -14,7 +14,7 @@
     "regional_context_total": 0,
     "registers": {
       "enforcement_action": {
-        "bytes": 314855,
+        "bytes": 314792,
         "matching_policy": "Facility totals require a site, permit, postcode or other strong installation identifier. Operator-only matches are retained as ambiguous and excluded from facility totals. County/local-authority matches are regional context only.",
         "ok": true,
         "operator_only_ambiguous_count": 0,
@@ -26,7 +26,7 @@
         "row_count_parsed": 7696,
         "row_limit_reached": false,
         "schema_validated": true,
-        "sha256": "07489d51a04e54a6ea6e1007aeca5a3a86a1c28a0693c74c4b850e902d943017",
+        "sha256": "ad87cc2dc1d5df56dad4b9372918a4f0bed80db8355f1b6a6798b95c9cc1ed0d",
         "status_code": 200,
         "status_counts": {
           "Caution": 5,
@@ -52,7 +52,7 @@
         ]
       },
       "industrial_installations": {
-        "bytes": 569112,
+        "bytes": 569093,
         "matching_policy": "Facility totals require a site, permit, postcode or other strong installation identifier. Operator-only matches are retained as ambiguous and excluded from facility totals. County/local-authority matches are regional context only.",
         "ok": true,
         "operator_only_ambiguous_count": 0,
@@ -64,7 +64,7 @@
         "row_count_parsed": 5202,
         "row_limit_reached": false,
         "schema_validated": true,
-        "sha256": "e74a583620d8c3fa8b4ccf60f04ca1cb3695784829e174780f99ad9ec2e91c3e",
+        "sha256": "a0aea3431f68980d547d7aad50af39c0b501613fbceb9e8059d3c94aa2779fc7",
         "status_code": 200,
         "status_counts": {
           "unknown": 5202
@@ -91,7 +91,7 @@
         ]
       },
       "waste_operations": {
-        "bytes": 884601,
+        "bytes": 884691,
         "matching_policy": "Facility totals require a site, permit, postcode or other strong installation identifier. Operator-only matches are retained as ambiguous and excluded from facility totals. County/local-authority matches are regional context only.",
         "ok": true,
         "operator_only_ambiguous_count": 0,
@@ -103,15 +103,15 @@
         "row_count_parsed": 9573,
         "row_limit_reached": false,
         "schema_validated": true,
-        "sha256": "dc4384714f3565b4a0c134ff937d5b9f6c01582c474b49eed79b56dd3f4e8dfe",
+        "sha256": "72426e60ec40c5d743d8ec161233c7ee40ded9a740b5bc32cca07552ed8647f3",
         "status_code": 200,
         "status_counts": {
-          "Closure & Aftercare": 770,
-          "Effective": 8747,
+          "Closure & Aftercare": 769,
+          "Effective": 8749,
           "Fully Suspended": 12,
           "Part Surrendered": 2,
           "Partially Revoked": 17,
-          "Partially Suspended": 25
+          "Partially Suspended": 24
         },
         "target_match_count": 0,
         "target_matches": [],
@@ -134,7 +134,7 @@
           "suspended_date": 10,
           "trading_name": 45,
           "transfer_date": 1332,
-          "variation_date": 3978,
+          "variation_date": 3977,
           "waste_management_licence_no": 9573
         },
         "url": "https://environment.data.gov.uk/public-register/downloads/waste-operations",
@@ -151,283 +151,17 @@
   },
   "event_context_count": 0,
   "naei": {
-    "errors": [],
-    "ok": true,
-    "priority_resources": [
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'naei.energysecurity.gov.uk\\', port=443): Max retries exceeded with url: /air-pollutants/air-pollutant-emissions-data (Caused by NameResolutionError(\"HTTPSConnection(host=\\'naei.energysecurity.gov.uk\\', port=443): Failed to resolve \\'naei.energysecurity.gov.uk\\' ([Errno -3] Temporary failure in name resolution)\"))'))",
+    "errors": [
       {
-        "title": "Emission factors",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors"
-      },
-      {
-        "title": "Emission factors database",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors/emission-factors-database"
-      },
-      {
-        "title": "Emission factors for transport",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors/emission-factors-transport"
-      },
-      {
-        "title": "Emission Factor Selector",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors/emission-factors-database"
-      },
-      {
-        "title": "UK Air Quality Pivot Table 2026 (XLSX 46.02 MB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2026-02/PivotTableViewer_naei24_AQ_2026_02_26.xlsx"
-      },
-      {
-        "title": "UK Air Quality Inventory Data: 1990-2024 - Machine Readable CSV Files (ZIP 13.8 KB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2026-07/NAEI24_AQ_CSV_files.zip"
-      },
-      {
-        "title": "Emissions from Point Sources",
-        "url": "https://naei.energysecurity.gov.uk/data/maps/emissions-point-sources"
-      },
-      {
-        "title": "Gridded Emissions Data",
-        "url": "https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions"
-      },
-      {
-        "title": "Annex V: Gridded Emissions data for 2023 (XLSX 16.88 MB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2025-04/annex_v_gridded_emissions_2023_v1.0.xlsx"
-      },
-      {
-        "title": "Annex VI: Emissions from Large Point Sources for 2023 (XLSX 265.95 KB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2025-04/annex_vi_lps_emissions_2023_v1.0.xlsx"
+        "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'naei.energysecurity.gov.uk\\', port=443): Max retries exceeded with url: /air-pollutants/air-pollutant-emissions-data (Caused by NameResolutionError(\"HTTPSConnection(host=\\'naei.energysecurity.gov.uk\\', port=443): Failed to resolve \\'naei.energysecurity.gov.uk\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
       }
     ],
-    "resources": [
-      {
-        "title": "Skip to main content",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data#main-content"
-      },
-      {
-        "title": "Home",
-        "url": "https://naei.energysecurity.gov.uk/"
-      },
-      {
-        "title": "Data",
-        "url": "https://naei.energysecurity.gov.uk/data"
-      },
-      {
-        "title": "Maps",
-        "url": "https://naei.energysecurity.gov.uk/data/maps"
-      },
-      {
-        "title": "UK totals",
-        "url": "https://naei.energysecurity.gov.uk/data/uk-totals"
-      },
-      {
-        "title": "UK emissions data selector",
-        "url": "https://naei.energysecurity.gov.uk/data/data-selector"
-      },
-      {
-        "title": "Licensing",
-        "url": "https://naei.energysecurity.gov.uk/data/licensing"
-      },
-      {
-        "title": "About the inventory",
-        "url": "https://naei.energysecurity.gov.uk/about-inventory"
-      },
-      {
-        "title": "National inventory system",
-        "url": "https://naei.energysecurity.gov.uk/about-inventory/national-inventory-system"
-      },
-      {
-        "title": "NAEI Methodology",
-        "url": "https://naei.energysecurity.gov.uk/about-inventory/inventory-methodology"
-      },
-      {
-        "title": "Quality Assurance & Quality Control (QA/QC)",
-        "url": "https://naei.energysecurity.gov.uk/about-inventory/quality-assurance-quality-control-qaqc"
-      },
-      {
-        "title": "FAQs",
-        "url": "https://naei.energysecurity.gov.uk/about-inventory/frequently-asked-questions"
-      },
-      {
-        "title": "Air pollutants",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants"
-      },
-      {
-        "title": "Why do we estimate AQ emissions?",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants/why-do-we-estimate-air-quality-aq-emissions"
-      },
-      {
-        "title": "UK Emissions Map",
-        "url": "https://naei.energysecurity.gov.uk/emissionsapp/"
-      },
-      {
-        "title": "Air Pollutant Emissions Data",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data"
-      },
-      {
-        "title": "Devolved government AQ Emissions Inventories",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants/devolved-government-air-quality-emissions"
-      },
-      {
-        "title": "Air Pollutant Reports",
-        "url": "https://naei.energysecurity.gov.uk/reports?title=&field_categories_target_id=12"
-      },
-      {
-        "title": "Making projections - Air Quality",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants/making-projections-air-quality"
-      },
-      {
-        "title": "Greenhouse gases",
-        "url": "https://naei.energysecurity.gov.uk/greenhouse-gases"
-      },
-      {
-        "title": "Why do we estimate GHG emissions?",
-        "url": "https://naei.energysecurity.gov.uk/greenhouse-gases/why-do-we-estimate-ghg-emissions"
-      },
-      {
-        "title": "Greenhouse Gas target",
-        "url": "https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-targets"
-      },
-      {
-        "title": "Local Authority Greenhouse Gas Map",
-        "url": "https://naei.energysecurity.gov.uk/laghgapp/"
-      },
-      {
-        "title": "Greenhouse Gas Emissions Data",
-        "url": "https://naei.energysecurity.gov.uk/greenhouse-gases/greenhouse-gas-emissions-data"
-      },
-      {
-        "title": "Devolved government GHG Emission Inventories",
-        "url": "https://naei.energysecurity.gov.uk/greenhouse-gases/devolved-government-greenhouse-gas-emissions"
-      },
-      {
-        "title": "Greenhouse Gas Reports",
-        "url": "https://naei.energysecurity.gov.uk/reports?title=&field_categories_target_id=13"
-      },
-      {
-        "title": "Making projections - Greenhouse Gases",
-        "url": "https://naei.energysecurity.gov.uk/greenhouse-gases/making-projections-greenhouse-gases"
-      },
-      {
-        "title": "Emission factors",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors"
-      },
-      {
-        "title": "Emission factors database",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors/emission-factors-database"
-      },
-      {
-        "title": "Emission factors for transport",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors/emission-factors-transport"
-      },
-      {
-        "title": "Glossary",
-        "url": "https://naei.energysecurity.gov.uk/glossary"
-      },
-      {
-        "title": "Common Terms",
-        "url": "https://naei.energysecurity.gov.uk/glossary/common-terms"
-      },
-      {
-        "title": "CRT Code List",
-        "url": "https://naei.energysecurity.gov.uk/glossary/crt-code-list"
-      },
-      {
-        "title": "NFR Code List",
-        "url": "https://naei.energysecurity.gov.uk/glossary/nfr-code-list"
-      },
-      {
-        "title": "Home",
-        "url": "https://naei.energysecurity.gov.uk/"
-      },
-      {
-        "title": "Air pollutants",
-        "url": "https://naei.energysecurity.gov.uk/air-pollutants"
-      },
-      {
-        "title": "UK Emissions Data Selector",
-        "url": "https://naei.energysecurity.gov.uk/data/data-selector"
-      },
-      {
-        "title": "Emission Factor Selector",
-        "url": "https://naei.energysecurity.gov.uk/emission-factors/emission-factors-database"
-      },
-      {
-        "title": "UK Air Quality Pivot Table 2026 (XLSX 46.02 MB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2026-02/PivotTableViewer_naei24_AQ_2026_02_26.xlsx"
-      },
-      {
-        "title": "UK Air Quality Inventory Data: 1990-2024 - Machine Readable CSV Files (ZIP 13.8 KB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2026-07/NAEI24_AQ_CSV_files.zip"
-      },
-      {
-        "title": "Annex I: Sectoral UK Emissions for 1990-2024 (XLSX 1.55 MB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2026-02/Final_UK_Annex1_Submission_2026_01_29.xlsx"
-      },
-      {
-        "title": "Informative Inventory Report: 1990-2024",
-        "url": "https://naei.energysecurity.gov.uk/reports/uk-informative-inventory-report-1990-2024"
-      },
-      {
-        "title": "Air Pollutant Inventories for England, Scotland, Wales and Northern Ireland: 2005-2024",
-        "url": "https://naei.energysecurity.gov.uk/reports/air-pollutant-inventories-england-scotland-wales-and-northern-ireland-2005-2024"
-      },
-      {
-        "title": "UK Emissions Interactive Map",
-        "url": "https://naei.energysecurity.gov.uk/emissionsapp/"
-      },
-      {
-        "title": "Emissions from Point Sources",
-        "url": "https://naei.energysecurity.gov.uk/data/maps/emissions-point-sources"
-      },
-      {
-        "title": "Gridded Emissions Data",
-        "url": "https://naei.energysecurity.gov.uk/data/maps/download-gridded-emissions"
-      },
-      {
-        "title": "Annex IV: Projected UK Emissions for 2025-2050 (XLSX 316 KB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2026-03/Final_UK_AnnexIV_Submission_2026_03_12.xlsx"
-      },
-      {
-        "title": "Annex V: Gridded Emissions data for 2023 (XLSX 16.88 MB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2025-04/annex_v_gridded_emissions_2023_v1.0.xlsx"
-      },
-      {
-        "title": "Annex VI: Emissions from Large Point Sources for 2023 (XLSX 265.95 KB)",
-        "url": "https://naei.energysecurity.gov.uk/sites/default/files/2025-04/annex_vi_lps_emissions_2023_v1.0.xlsx"
-      },
-      {
-        "title": "NMVOC Speciation Profiles",
-        "url": "https://naei.energysecurity.gov.uk/reports/nmvoc-speciation-profiles-naei23-update"
-      },
-      {
-        "title": "Data Archive",
-        "url": "https://naei.energysecurity.gov.uk/data-archive"
-      },
-      {
-        "title": "©Crown Copyright",
-        "url": "http://www.nationalarchives.gov.uk/information-management/our-services/crown-copyright.htm"
-      },
-      {
-        "title": "Accessibility Statement",
-        "url": "https://naei.energysecurity.gov.uk/accessibility-statement"
-      },
-      {
-        "title": "Cookies",
-        "url": "https://naei.energysecurity.gov.uk/cookies"
-      },
-      {
-        "title": "Privacy Policy",
-        "url": "https://naei.energysecurity.gov.uk/privacy-policy"
-      },
-      {
-        "title": "Terms and Conditions",
-        "url": "https://naei.energysecurity.gov.uk/terms-and-conditions"
-      },
-      {
-        "title": "Contact",
-        "url": "https://naei.energysecurity.gov.uk/contact"
-      }
-    ],
+    "ok": false,
+    "priority_resources": [],
+    "resources": [],
     "role": "national emissions inventory, point-source and gridded-emissions context; not local source attribution",
     "source": "naei",
-    "status_code": 200,
     "url": "https://naei.energysecurity.gov.uk/air-pollutants/air-pollutant-emissions-data"
   },
   "note": "National monitoring and inventories lead discovery. Planning and commercial context run only inside data-discovered event windows.",

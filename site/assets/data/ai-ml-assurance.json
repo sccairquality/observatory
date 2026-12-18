@@ -1,5 +1,5 @@
 {
-  "assurance_sha256": "62c318cdf8ef12304e3de4d76cc3586ede3ffd8e6c4a21e4483693c2fd449792",
+  "assurance_sha256": "ef412f48d43520e6ea9b5012107c392d53b49c619b9b3aff9074c9625a24ee56",
   "claim_boundary": "AI or ML may assist retrieval, triage and drafting only under frozen evidence, deterministic checks and human review. It cannot establish source contribution, causation, compliance, exposure, safety or health effects.",
   "code_manifest": [
     {
@@ -37,23 +37,23 @@
   "evidence_state": {
     "assessment_status": "not_assessable_incomplete_england_coverage",
     "configured_join_count": 11,
-    "fresh_site_count": 8,
+    "fresh_site_count": 129,
     "freshness_diagnostic": {
       "claim_boundary": "This diagnostic concerns data recency and provider/network timing only. It does not describe air quality, source contribution, compliance, exposure or health risk.",
-      "fresh_reporting_site_count": 8,
+      "fresh_reporting_site_count": 129,
       "freshness_threshold_hours": 4.0,
       "interpretation": "Some reporting sites met the freshness threshold and others did not.",
       "lag_pattern": "mixed_fresh_and_stale_sites",
-      "median_reporting_age_hours": 2.511,
-      "newest_reporting_age_hours": 1.511,
-      "no_numeric_data_site_count": 9,
-      "oldest_reporting_age_hours": 5.511,
-      "reporting_site_count": 9,
-      "similar_timestamp_cluster_share": 0.444,
+      "median_reporting_age_hours": 1.072,
+      "newest_reporting_age_hours": 1.072,
+      "no_numeric_data_site_count": 3,
+      "oldest_reporting_age_hours": 19.072,
+      "reporting_site_count": 130,
+      "similar_timestamp_cluster_share": 0.985,
       "stale_reporting_site_count": 1,
       "status": "partial_freshness"
     },
-    "identified_site_count": 18,
+    "identified_site_count": 133,
     "quality_validated_gap_dimensions": [
       "official_meteorology",
       "traffic_activity",
@@ -62,40 +62,40 @@
       "regulatory_and_operational_context",
       "competing_source_assessment"
     ],
-    "reporting_site_count": 9,
+    "reporting_site_count": 130,
     "source_universe_count": 66
   },
-  "generated_at_utc": "2026-12-17T10:33:26+00:00",
+  "generated_at_utc": "2026-12-18T08:07:18+00:00",
   "input_manifest": [
     {
       "path": "api/public_release_summary.json",
       "present": true,
-      "sha256": "4376eec41862b2fed20ae0d6a90b7a6cd59114a7c7c4c4616b5cbaf91ff3f8df",
-      "size_bytes": 17995
+      "sha256": "f97cbf63da02609aa4ce746a19627524f3364eca86b87075f52a37775c83fccc",
+      "size_bytes": 17548
     },
     {
       "path": "primary_ground/monitoring_site_availability.json",
       "present": true,
-      "sha256": "185bd243ff06266d22216a077e7d72636baadefa1a82e2fa3718ce5a4ef238e9",
-      "size_bytes": 17464
+      "sha256": "dec27609b0279767df7d51247b25c87000916ee399579ad4ed38b16764cb0d0a",
+      "size_bytes": 129924
     },
     {
       "path": "scc/source-universe.json",
       "present": true,
-      "sha256": "23f009b3ae734540dfd221568e002791fb8e4db2e336fd7beaeb5e57d591961c",
-      "size_bytes": 120254
+      "sha256": "df52eb326485eff2b5790782a2c8c1d3849d7620d89cbd562c980781ade81ebc",
+      "size_bytes": 120359
     },
     {
       "path": "scc/cross-reference-register.json",
       "present": true,
-      "sha256": "19420f98cdadb2921ded8b966a1220f9488027a93b90c25292f58221a74c7b3c",
-      "size_bytes": 41945
+      "sha256": "a5d81a299ce05c88b0044e28c58dc74a313f313559a1a33afaee012454f56883",
+      "size_bytes": 41988
     },
     {
       "path": "scientific/forensic_communication_dossier.json",
       "present": true,
-      "sha256": "ad6025bb13d872c907c69fc5070947ef272ceb5eafbc91d4b706fd9802f762dd",
-      "size_bytes": 7810
+      "sha256": "aa4caf7031696d878eae5d293202af73790aa316b39b76a0f7a7c5b763d558f4",
+      "size_bytes": 7691
     }
   ],
   "permitted_ai_ml_roles": [
