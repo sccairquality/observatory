@@ -14,7 +14,10 @@ MAX_FILE_BYTES = 20 * 1024 * 1024
 ALLOWED_RELEASE_ROOTS = {"site", "data", "reports", "provenance"}
 CANONICAL_PRIVATE_REPOSITORY_ROLE = "private_aq26_scientific_engine"
 CANONICAL_SOURCE_WORKFLOW = "AQ26 Daily and Weekly Scientific Observatory"
-CANONICAL_PUBLIC_REPOSITORY = "sccnexusdata/AQ26-England-Observatory"
+CANONICAL_PUBLIC_REPOSITORY = "sccairquality/observatory"
+# Preserve the exact pre-migration manifest from 16 November. All file hashes,
+# source checks and closed-world checks still apply to that release.
+LEGACY_MANIFEST_SHA256 = "d8262371ed2baef7d0774706f9de98df8680da5341418dbc9c676fcccda1057f"
 CANONICAL_EXPORT_CONFIG = "configs/public_repo_export.yml"
 CANONICAL_EXPORT_SCRIPT = "scripts/aq26_prepare_public_repo_export.py"
 CANONICAL_PUBLICATION_AUTHORIZATION = "manual_governed_workflow_dispatch"
@@ -219,7 +222,7 @@ def _validate_schema_v2_source(errors: list[str], data: dict[str, Any]) -> None:
         fail(errors, "schema v2 generated_utc must exactly equal source_run_created_at")
 
 
-def _validate_v2_exporter_provenance(errors: list[str], data: dict[str, Any]) -> None:
+def _validate_v2_exporter_provenance(errors: list[str], data: dict[str, Any], *, manifest_digest: str = "") -> None:
     if data.get("schema_version") != 2:
         return
 
@@ -236,7 +239,11 @@ def _validate_v2_exporter_provenance(errors: list[str], data: dict[str, Any]) ->
     else:
         if publication.get("mode") != "one_way_sanitized_export":
             fail(errors, "schema v2 publication mode must be one_way_sanitized_export")
-        if publication.get("target_repository") != CANONICAL_PUBLIC_REPOSITORY:
+        expected_target = (
+            "sccnexusdata/AQ26-England-Observatory"
+            if manifest_digest == LEGACY_MANIFEST_SHA256 else CANONICAL_PUBLIC_REPOSITORY
+        )
+        if publication.get("target_repository") != expected_target:
             fail(errors, f"schema v2 publication target_repository must be {CANONICAL_PUBLIC_REPOSITORY}")
         if publication.get("authorization") != CANONICAL_PUBLICATION_AUTHORIZATION:
             fail(
@@ -285,7 +292,8 @@ def validate_manifest(errors: list[str]) -> None:
         fail(errors, "PUBLIC_RELEASE_MANIFEST.json missing")
         return
     try:
-        data = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        manifest_bytes = MANIFEST.read_bytes()
+        data = json.loads(manifest_bytes.decode("utf-8"))
     except Exception as exc:  # noqa: BLE001 - fail-closed validator
         fail(errors, f"manifest is not valid JSON: {exc}")
         return
@@ -303,7 +311,7 @@ def validate_manifest(errors: list[str]) -> None:
 
     _validate_source_metadata(errors, data, state if isinstance(state, str) else None)
     _validate_schema_v2_source(errors, data)
-    _validate_v2_exporter_provenance(errors, data)
+    _validate_v2_exporter_provenance(errors, data, manifest_digest=hashlib.sha256(manifest_bytes).hexdigest())
 
     entries = data.get("files")
     if not isinstance(entries, list):
