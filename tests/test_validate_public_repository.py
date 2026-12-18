@@ -67,7 +67,7 @@ class PublicRepositoryValidatorTests(unittest.TestCase):
                     "manifest_timestamp_basis": "source_run_created_at",
                     "publication": {
                         "mode": "one_way_sanitized_export",
-                        "target_repository": "sccnexusdata/AQ26-England-Observatory",
+                        "target_repository": "sccairquality/observatory",
                         "authorization": "manual_governed_workflow_dispatch",
                     },
                     "exporter": {
@@ -122,6 +122,15 @@ class PublicRepositoryValidatorTests(unittest.TestCase):
         validator.validate_manifest(errors)
         self.assertTrue(any("manifest file_count mismatch" in error for error in errors))
         self.assertTrue(any("manifest total_bytes mismatch" in error for error in errors))
+
+    def test_retired_target_is_rejected_for_a_new_manifest(self) -> None:
+        self._write_release(schema_version=2)
+        manifest = json.loads(validator.MANIFEST.read_bytes())
+        manifest["publication"]["target_repository"] = "sccnexusdata/AQ26-England-Observatory"
+        validator.MANIFEST.write_text(json.dumps(manifest), encoding="utf-8")
+        errors: list[str] = []
+        validator.validate_manifest(errors)
+        self.assertTrue(any("target_repository must be" in error for error in errors))
 
     def test_valid_schema_v2_exporter_and_source_provenance_passes(self) -> None:
         self._write_release(schema_version=2)
