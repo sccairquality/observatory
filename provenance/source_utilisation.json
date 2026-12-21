@@ -3,8 +3,7 @@
   "data_universe": {
     "availability_counts": {
       "actual_operational": 9,
-      "actual_partial": 12,
-      "degraded": 1,
+      "actual_partial": 13,
       "disabled": 1,
       "potential_registered": 43
     },
@@ -175,7 +174,8 @@
           "environment_agency_public_register"
         ],
         "partial_sources": [
-          "environment_agency_public_register"
+          "environment_agency_public_register",
+          "naei"
         ],
         "potential_sources": [
           "planning_data",
@@ -207,6 +207,7 @@
         ],
         "partial_sources": [
           "environment_agency_public_register",
+          "naei",
           "dft_road_traffic",
           "met_office_land_observations",
           "met_office_global_spot",
@@ -513,6 +514,17 @@
       {
         "capabilities": [
           "competing_source_assessment",
+          "regulatory_and_operational_context"
+        ],
+        "current_stage": "metadata_only",
+        "name": "National Atmospheric Emissions Inventory",
+        "next_action": "implement_or_complete_retrieval_and_sample_validation",
+        "public_claim_use_allowed": false,
+        "source_id": "naei"
+      },
+      {
+        "capabilities": [
+          "competing_source_assessment",
           "fire_and_satellite_context"
         ],
         "current_stage": "metadata_only",
@@ -679,9 +691,9 @@
       "next_action": "Complete comparator, meteorology and competing-source validation.",
       "production_ready": false,
       "quality_validated": true,
-      "record_count": 756,
+      "record_count": 752,
       "records_downloaded": true,
-      "records_or_targets": 756,
+      "records_or_targets": 752,
       "records_validated": true,
       "role": "monitoring_context_only",
       "secret_status": "not_required",
@@ -712,9 +724,9 @@
       "next_action": "Validate schema, units, time basis, quality flags and lineage.",
       "production_ready": false,
       "quality_validated": false,
-      "record_count": 22471,
+      "record_count": 22473,
       "records_downloaded": true,
-      "records_or_targets": 22471,
+      "records_or_targets": 22473,
       "records_validated": false,
       "role": "official_source_candidate",
       "secret_status": "not_required",
@@ -762,20 +774,20 @@
       "target_linkage_validated": false
     },
     {
-      "actual_stage": "failed",
+      "actual_stage": "metadata_only",
       "authority": "official",
       "cadence": "weekly",
-      "canonical_stage": "failed",
+      "canonical_stage": "metadata_only",
       "collector_implemented": true,
-      "collector_status": "Failed",
-      "connectivity_successful": false,
+      "collector_status": "Metadata/index only",
+      "connectivity_successful": true,
       "credential_status": "not_required",
       "expected_stage": "metadata_only",
       "jurisdiction": null,
       "licence": null,
-      "metadata_discovered": false,
+      "metadata_discovered": true,
       "metadata_or_index_count": 0,
-      "next_action": "Repair and retest the collector before use.",
+      "next_action": "Harvest and validate underlying records; metadata is not measurement evidence.",
       "production_ready": false,
       "quality_validated": false,
       "record_count": 0,
@@ -1067,13 +1079,13 @@
       "jurisdiction": null,
       "licence": null,
       "metadata_discovered": true,
-      "metadata_or_index_count": 30,
+      "metadata_or_index_count": 29,
       "next_action": "Harvest and validate underlying records; metadata is not measurement evidence.",
       "production_ready": false,
       "quality_validated": false,
-      "record_count": 30,
+      "record_count": 29,
       "records_downloaded": false,
-      "records_or_targets": 30,
+      "records_or_targets": 29,
       "records_validated": false,
       "role": "satellite_catalogue",
       "secret_status": "present",
@@ -1103,9 +1115,9 @@
       "next_action": "Validate schema, units, time basis, quality flags and lineage.",
       "production_ready": false,
       "quality_validated": false,
-      "record_count": 227,
+      "record_count": 226,
       "records_downloaded": true,
-      "records_or_targets": 227,
+      "records_or_targets": 226,
       "records_validated": false,
       "role": "low_cost_sensor_network",
       "secret_status": "present",
@@ -1971,9 +1983,9 @@
       "next_action": "Validate schema, units, time basis, quality flags and lineage.",
       "production_ready": false,
       "quality_validated": false,
-      "record_count": 85,
+      "record_count": 79,
       "records_downloaded": true,
-      "records_or_targets": 85,
+      "records_or_targets": 79,
       "records_validated": false,
       "role": "wildfire_and_burning_confounder",
       "secret_status": "present",
@@ -2694,8 +2706,7 @@
   "stage_counts": {
     "archive_disabled": 1,
     "credential_present": 8,
-    "failed": 1,
-    "metadata_only": 4,
+    "metadata_only": 5,
     "not_configured": 43,
     "production_usable": 1,
     "quality_validated": 1,

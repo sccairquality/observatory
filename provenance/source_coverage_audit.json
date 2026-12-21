@@ -1,6 +1,6 @@
 {
   "all_known_sources_considered": true,
-  "bounded_data_availability_release_ready": false,
+  "bounded_data_availability_release_ready": true,
   "catalogue_source_count": 66,
   "claim_boundary": "Coverage and successful access do not establish source attribution, causation, permit breach, exposure, health impact or legal non-compliance.",
   "class_counts": {
@@ -67,12 +67,10 @@
     "serpapi"
   ],
   "evidence_policy": "Every known stream is retained with an explicit stage and disposition. Credentials, connectivity, metadata, records, validation and production usability are distinct. No missing stream may be silently treated as considered.",
-  "failed_sources": [
-    "naei"
-  ],
+  "failed_sources": [],
   "fallback_source_used": null,
-  "generated_at_utc": "2026-12-18T08:05:22+00:00",
-  "live_release_ready": false,
+  "generated_at_utc": "2026-12-21T13:18:53+00:00",
+  "live_release_ready": true,
   "mandatory_source_groups": [
     {
       "alternatives": [
@@ -93,7 +91,7 @@
           "id": "laqn_imperial",
           "name": "Imperial College London LAQN API",
           "passed": true,
-          "record_count": 756,
+          "record_count": 752,
           "role": "validated_london_continuity_fallback"
         }
       ],
@@ -128,7 +126,7 @@
       "name": "Environment Agency Public Register",
       "not_applicable": false,
       "passed": true,
-      "record_count": 22471,
+      "record_count": 22473,
       "required_for_run": true,
       "secret_status": "not_required"
     },
@@ -145,13 +143,13 @@
       "secret_status": "not_required"
     },
     {
-      "actual_stage": "failed",
+      "actual_stage": "metadata_only",
       "collector_implemented": true,
       "expected_stage": "metadata_only",
       "id": "naei",
       "name": "National Atmospheric Emissions Inventory",
       "not_applicable": false,
-      "passed": false,
+      "passed": true,
       "record_count": 0,
       "required_for_run": true,
       "secret_status": "not_required"
@@ -224,7 +222,7 @@
       "name": "NASA Earthdata Common Metadata Repository",
       "not_applicable": false,
       "passed": true,
-      "record_count": 30,
+      "record_count": 29,
       "required_for_run": true,
       "secret_status": "present"
     },
@@ -236,7 +234,7 @@
       "name": "NASA FIRMS VIIRS and MODIS active fire data",
       "not_applicable": false,
       "passed": true,
-      "record_count": 85,
+      "record_count": 79,
       "required_for_run": true,
       "secret_status": "present"
     }
@@ -292,15 +290,7 @@
     "waste_data_interrogator",
     "whatdotheyknow"
   ],
-  "release_blockers": [
-    {
-      "actual_stage": "failed",
-      "expected_stage": "metadata_only",
-      "id": "naei",
-      "kind": "mandatory_stream",
-      "reason": "mandatory evidence stream has not reached its minimum validated stage"
-    }
-  ],
+  "release_blockers": [],
   "silent_omissions": [],
   "sources": [
     {
@@ -404,7 +394,7 @@
       "name": "Imperial College London LAQN API",
       "ok": true,
       "priority": 1,
-      "record_count": 756,
+      "record_count": 752,
       "scientific_influence_allowed": null,
       "secret_status": "not_required",
       "source_registers": [
@@ -432,7 +422,7 @@
       "name": "Environment Agency Public Register",
       "ok": true,
       "priority": 1,
-      "record_count": 22471,
+      "record_count": 22473,
       "scientific_influence_allowed": null,
       "secret_status": "not_required",
       "source_registers": [
@@ -471,7 +461,7 @@
     },
     {
       "access": null,
-      "actual_stage": "failed",
+      "actual_stage": "metadata_only",
       "authentication_strategy": "none",
       "authority": "official",
       "cadence": "weekly",
@@ -486,7 +476,7 @@
       "jurisdiction": null,
       "licence": null,
       "name": "National Atmospheric Emissions Inventory",
-      "ok": false,
+      "ok": true,
       "priority": null,
       "record_count": 0,
       "scientific_influence_allowed": null,
@@ -736,7 +726,7 @@
       "name": "NASA Earthdata Common Metadata Repository",
       "ok": true,
       "priority": null,
-      "record_count": 30,
+      "record_count": 29,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -763,7 +753,7 @@
       "name": "PurpleAir API",
       "ok": true,
       "priority": null,
-      "record_count": 227,
+      "record_count": 226,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -1496,7 +1486,7 @@
       "name": "NASA FIRMS VIIRS and MODIS active fire data",
       "ok": true,
       "priority": 1,
-      "record_count": 85,
+      "record_count": 79,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -2102,14 +2092,13 @@
   "stage_counts": {
     "archive_disabled": 1,
     "credential_present": 8,
-    "failed": 1,
-    "metadata_only": 4,
+    "metadata_only": 5,
     "not_applicable_no_discovered_event": 4,
     "not_configured": 39,
     "quality_validated": 2,
     "records_downloaded": 7
   },
-  "status": "test_environment_ready_with_release_blockers",
+  "status": "live_release_ready",
   "test_environment_ready": true,
   "undeclared_outputs": []
 }

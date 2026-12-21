@@ -25,7 +25,7 @@
   "facility_dossier_population_count": 0,
   "facility_monitor_baseline": "outputs/convergence/facility_monitor_baseline.json",
   "fresh_physical_site_count": 129,
-  "generated": "2026-12-18T08:04:19+00:00",
+  "generated": "2026-12-21T13:17:58+00:00",
   "legacy_drive_inventory_counts": {
     "content_duplicate_object_count": 0,
     "content_unique_count": 0,
@@ -62,7 +62,7 @@
   "primary_measurement_source_id": "uk_air_sos_current_particle",
   "primary_measurement_sources_ready": 2,
   "primary_measurement_timeseries_count": 237,
-  "primary_measurement_valid_observation_count": 16198,
+  "primary_measurement_valid_observation_count": 16217,
   "priority_join_execution": "outputs/convergence/priority_join_execution.json",
   "public_release_contract": "outputs/api/public_release_summary.json",
   "readiness": {
@@ -73,7 +73,7 @@
     "evidence_total": 0,
     "executed_join_count": 0,
     "external_review_ready": "ready_for_methodology_and_data_gap_interrogation",
-    "fresh_measurement_timeseries_count": 231,
+    "fresh_measurement_timeseries_count": 230,
     "fresh_physical_site_count": 129,
     "gates": {
       "comparator_checked": "not_applicable_no_fresh_screening_events_monitor_roles_pending",

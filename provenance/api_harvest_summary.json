@@ -21,7 +21,7 @@
   "drive_role": "archive_disabled_not_collected",
   "environmental_assessment_status": "not_assessable_incomplete_england_coverage",
   "fresh_physical_site_count": 129,
-  "generated_at_utc": "2026-12-18T08:04:19+00:00",
+  "generated_at_utc": "2026-12-21T13:17:58+00:00",
   "implementation_counts": {
     "archive_disabled": 1,
     "collector_not_yet_implemented": 3,
@@ -45,7 +45,7 @@
   "primary_measurement_provider_numeric_observation_count": 16827,
   "primary_measurement_sources_ready": 2,
   "primary_measurement_timeseries_count": 237,
-  "primary_measurement_valid_observation_count": 16198,
+  "primary_measurement_valid_observation_count": 16217,
   "primary_mode": "api_first_environmental_observatory",
   "reporting_measurement_timeseries_count": 232,
   "reporting_physical_site_count": 130,
@@ -153,7 +153,7 @@
       "name": "Imperial College London LAQN API",
       "ok": true,
       "priority": 1,
-      "record_count": 756,
+      "record_count": 752,
       "scientific_influence_allowed": null,
       "secret_status": "not_required",
       "source_registers": [
@@ -181,7 +181,7 @@
       "name": "Environment Agency Public Register",
       "ok": true,
       "priority": 1,
-      "record_count": 22471,
+      "record_count": 22473,
       "scientific_influence_allowed": null,
       "secret_status": "not_required",
       "source_registers": [
@@ -220,7 +220,7 @@
     },
     {
       "access": null,
-      "actual_stage": "failed",
+      "actual_stage": "metadata_only",
       "authentication_strategy": "none",
       "authority": "official",
       "cadence": "weekly",
@@ -235,7 +235,7 @@
       "jurisdiction": null,
       "licence": null,
       "name": "National Atmospheric Emissions Inventory",
-      "ok": false,
+      "ok": true,
       "priority": null,
       "record_count": 0,
       "scientific_influence_allowed": null,
@@ -485,7 +485,7 @@
       "name": "NASA Earthdata Common Metadata Repository",
       "ok": true,
       "priority": null,
-      "record_count": 30,
+      "record_count": 29,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -512,7 +512,7 @@
       "name": "PurpleAir API",
       "ok": true,
       "priority": null,
-      "record_count": 227,
+      "record_count": 226,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -1245,7 +1245,7 @@
       "name": "NASA FIRMS VIIRS and MODIS active fire data",
       "ok": true,
       "priority": 1,
-      "record_count": 85,
+      "record_count": 79,
       "scientific_influence_allowed": null,
       "secret_status": "present",
       "source_registers": [
@@ -1851,8 +1851,7 @@
   "stage_counts": {
     "archive_disabled": 1,
     "credential_present": 8,
-    "failed": 1,
-    "metadata_only": 4,
+    "metadata_only": 5,
     "not_applicable_no_discovered_event": 4,
     "not_configured": 39,
     "quality_validated": 2,

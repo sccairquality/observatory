@@ -85,7 +85,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 756,
+          "record_count": 752,
           "registered_in_run_catalogue": true
         }
       ],
@@ -130,7 +130,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 756,
+          "record_count": 752,
           "registered_in_run_catalogue": true
         },
         {
@@ -270,7 +270,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 85,
+          "record_count": 79,
           "registered_in_run_catalogue": true
         },
         {
@@ -290,7 +290,7 @@
           "minimum_stage": "metadata_only",
           "operational_records_available": false,
           "quality_validated": false,
-          "record_count": 30,
+          "record_count": 29,
           "registered_in_run_catalogue": true
         }
       ],
@@ -315,7 +315,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 22471,
+          "record_count": 22473,
           "registered_in_run_catalogue": true
         },
         {
@@ -349,7 +349,7 @@
           "registered_in_run_catalogue": true
         },
         {
-          "actual_stage": "failed",
+          "actual_stage": "metadata_only",
           "candidate_input_usable": false,
           "id": "naei",
           "minimum_stage": "records_downloaded",
@@ -400,11 +400,11 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 85,
+          "record_count": 79,
           "registered_in_run_catalogue": true
         },
         {
-          "actual_stage": "failed",
+          "actual_stage": "metadata_only",
           "candidate_input_usable": false,
           "id": "naei",
           "minimum_stage": "records_downloaded",
@@ -485,7 +485,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 756,
+          "record_count": 752,
           "registered_in_run_catalogue": true
         }
       ],
@@ -520,7 +520,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": true,
-          "record_count": 756,
+          "record_count": 752,
           "registered_in_run_catalogue": true
         },
         {
@@ -530,7 +530,7 @@
           "minimum_stage": "records_downloaded",
           "operational_records_available": true,
           "quality_validated": false,
-          "record_count": 22471,
+          "record_count": 22473,
           "registered_in_run_catalogue": true
         },
         {
@@ -550,7 +550,7 @@
           "minimum_stage": "metadata_only",
           "operational_records_available": false,
           "quality_validated": false,
-          "record_count": 30,
+          "record_count": 29,
           "registered_in_run_catalogue": true
         }
       ],
@@ -598,7 +598,7 @@
           "candidate_input_usable": true,
           "id": "environment_agency_public_register",
           "minimum_stage": "records_downloaded",
-          "record_count": 22471
+          "record_count": 22473
         },
         {
           "actual_stage": "credential_present",
@@ -642,7 +642,7 @@
           "candidate_input_usable": true,
           "id": "environment_agency_public_register",
           "minimum_stage": "records_downloaded",
-          "record_count": 22471
+          "record_count": 22473
         },
         {
           "actual_stage": "not_configured",
@@ -718,7 +718,7 @@
           "candidate_input_usable": true,
           "id": "laqn_imperial",
           "minimum_stage": "records_downloaded",
-          "record_count": 756
+          "record_count": 752
         },
         {
           "actual_stage": "metadata_only",
@@ -739,7 +739,7 @@
           "candidate_input_usable": true,
           "id": "purpleair",
           "minimum_stage": "records_downloaded",
-          "record_count": 227
+          "record_count": 226
         }
       ],
       "status": "candidate_inputs_available",
@@ -886,14 +886,14 @@
           "candidate_input_usable": true,
           "id": "nasa_firms",
           "minimum_stage": "records_downloaded",
-          "record_count": 85
+          "record_count": 79
         },
         {
           "actual_stage": "metadata_only",
           "candidate_input_usable": true,
           "id": "nasa_earthdata_cmr",
           "minimum_stage": "metadata_only",
-          "record_count": 30
+          "record_count": 29
         },
         {
           "actual_stage": "metadata_only",
@@ -954,7 +954,7 @@
           "candidate_input_usable": true,
           "id": "laqn_imperial",
           "minimum_stage": "records_downloaded",
-          "record_count": 756
+          "record_count": 752
         },
         {
           "actual_stage": "metadata_only",
@@ -1017,7 +1017,7 @@
       "right": "evidence_object",
       "sources": [
         {
-          "actual_stage": "failed",
+          "actual_stage": "metadata_only",
           "candidate_input_usable": false,
           "id": "naei",
           "minimum_stage": "records_downloaded",
@@ -1035,7 +1035,7 @@
           "candidate_input_usable": true,
           "id": "environment_agency_public_register",
           "minimum_stage": "records_downloaded",
-          "record_count": 22471
+          "record_count": 22473
         },
         {
           "actual_stage": "not_configured",

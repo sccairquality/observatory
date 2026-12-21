@@ -110,7 +110,7 @@
     "met_office_weather_datahub_land_observations": "records_downloaded",
     "nasa_earthdata_common_metadata_repository": "metadata_only",
     "nasa_firms_viirs_and_modis_active_fire_data": "records_downloaded",
-    "national_atmospheric_emissions_inventory": "failed",
+    "national_atmospheric_emissions_inventory": "metadata_only",
     "national_highways_webtris_traffic_data": "not_configured",
     "natural_england_designated_sites_data": "not_configured",
     "natural_resources_wales_public_register": "not_configured",

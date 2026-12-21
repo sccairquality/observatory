@@ -1,7 +1,7 @@
 {
   "authoritative_public_summary": "outputs/api/public_release_summary.json",
   "claim_boundary": "The public website may report verified acquisition, quality screening and explicitly bounded record-linkage results. It may not convert them into source attribution or causal findings.",
-  "contract_sha256": "70aefb4dc128f3f40f5f77027eb7a17179d14ca8f9ffb161f8732b271a441a4a",
+  "contract_sha256": "779ac0db798e32106ad793d4db93b32d97e59ae3fef04236650568d7cd5194b3",
   "convergence_message": "No episode was available for corroboration. Cross-source convergence was not applicable to an episode in this run.",
   "current_evidence_geography": "England",
   "data_availability_publication_allowed": true,
@@ -9,8 +9,8 @@
   "environmental_assessment_message": "No England-wide current environmental assessment is published because the governed monitoring coverage and freshness gate was not met.",
   "environmental_assessment_status": "not_assessable_incomplete_england_coverage",
   "final_release_contract_receipt": "outputs/api/final_release_contract_receipt.json",
-  "final_release_contract_sealed_at_utc": "2026-12-18T08:07:43+00:00",
-  "generated_at_utc": "2026-12-18T08:05:22+00:00",
+  "final_release_contract_sealed_at_utc": "2026-12-21T13:21:31+00:00",
+  "generated_at_utc": "2026-12-21T13:18:54+00:00",
   "harvest_integrity": {
     "complete_mandatory_harvest": true,
     "mandatory_context_harvest_status": "passed",
@@ -20,7 +20,7 @@
   },
   "measurement_count_reconciliation_passed": true,
   "programme_scope": "England",
-  "public_release_summary_sha256": "452eeb1de1b0f5eb63c0ef20d15ba5e00a62a0da0f4ebc616e9adae70eb752af",
+  "public_release_summary_sha256": "61f8e3e9c836aacc010b07bf10a8eb97f15b426c48472011a8af3a09b9867fd7",
   "public_wording": "Acquisition status distinguishes primary monitoring evidence from mandatory contextual sources. A degraded context harvest may support a clearly labelled data-availability release, but not an environmental episode, source, compliance, exposure or health finding. No England-wide current environmental assessment is published because the governed monitoring coverage and freshness gate was not met. No episode was available for corroboration. Cross-source convergence was not applicable to an episode in this run.",
   "run_cadence": "weekly",
   "scientific_claim_publication_allowed": false,

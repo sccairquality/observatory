@@ -1952,11 +1952,11 @@
     "configured_streams": [
       {
         "pollutant": "PM2.5",
-        "start_date": "2026-08-26"
+        "start_date": "2026-09-03"
       },
       {
         "pollutant": "PM10",
-        "start_date": "2026-08-26"
+        "start_date": "2026-09-03"
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01176",
@@ -2501,11 +2501,11 @@
     "configured_streams": [
       {
         "pollutant": "PM2.5",
-        "start_date": "2026-06-26"
+        "start_date": "2026-07-02"
       },
       {
         "pollutant": "PM10",
-        "start_date": "2026-06-26"
+        "start_date": "2026-07-02"
       }
     ],
     "detail_url": "https://uk-air.defra.gov.uk/networks/site-info?uka_id=UKA01162",
