@@ -2,7 +2,7 @@
   "ai_generated_during_release": false,
   "assets": {
     "aq26-facebook-briefing.jpg": {
-      "bytes": 170075,
+      "bytes": 169967,
       "format": "JPEG",
       "height": 1350,
       "layout": {
@@ -22,11 +22,11 @@
           "30 days in evidence"
         ]
       },
-      "sha256": "40fe8774ff12047e58ac06eae04769f4b00d429aa12ae5cf960a453f8761da4a",
+      "sha256": "c8c1e81273e6f0be53211854af031e2fe73ca809a129117f5898691f696184a7",
       "width": 1080
     },
     "aq26-instagram-01.jpg": {
-      "bytes": 152248,
+      "bytes": 152137,
       "format": "JPEG",
       "height": 1350,
       "layout": {
@@ -50,11 +50,11 @@
           "confuse them."
         ]
       },
-      "sha256": "5448a2267eb784b44f2a937c7d71fb651662e1e2ea3a39b732bef01596c8d6f9",
+      "sha256": "09a9a4cae2fd9cb601201cc80138d1e0768209e12d2744177fef227a4015d398",
       "width": 1080
     },
     "aq26-instagram-02.jpg": {
-      "bytes": 162420,
+      "bytes": 162318,
       "format": "JPEG",
       "height": 1350,
       "layout": {
@@ -74,11 +74,11 @@
           "represented"
         ]
       },
-      "sha256": "a35ee52b7bb660d8b9f576164b798c7f528061703b3095c2db93a412ec0385f2",
+      "sha256": "bbc3fdb0a7429179287995e037f4f62581db265b518ee8bfc6256da3373fbbc6",
       "width": 1080
     },
     "aq26-instagram-03.jpg": {
-      "bytes": 158873,
+      "bytes": 155866,
       "format": "JPEG",
       "height": 1350,
       "layout": {
@@ -98,7 +98,7 @@
           "assessment withheld"
         ]
       },
-      "sha256": "802f80b976c1346dca764ebdff1e115c8d6326d656e0e801994783eb75cac053",
+      "sha256": "ba09e3f7ff0b6d7ebe2b5928394014f6259e835456a0ea469ac0affb81d5c3ef",
       "width": 1080
     },
     "aq26-instagram-04.jpg": {
@@ -149,7 +149,7 @@
       "width": 1080
     },
     "aq26-website-share.jpg": {
-      "bytes": 104186,
+      "bytes": 104172,
       "format": "JPEG",
       "height": 630,
       "layout": {
@@ -168,11 +168,11 @@
           "England air-quality evidence"
         ]
       },
-      "sha256": "486fe8239096b3d3b877c79acd141c87c9acfa01f8c8bb1926e2c68a3da8f3fc",
+      "sha256": "41e0a957a05195a6b11f36defbf6274e89b76127a1d94c7fba036a8c6b02a05d",
       "width": 1200
     },
     "aq26-weekly-card.jpg": {
-      "bytes": 149031,
+      "bytes": 148842,
       "format": "JPEG",
       "height": 1080,
       "layout": {
@@ -185,18 +185,18 @@
         "subtitle_lines": [
           "Official records, reproducible calculations, visible gaps and explicit limits."
         ],
-        "title": "10,040 pollutant-day observations, made inspectable",
+        "title": "10,079 pollutant-day observations, made inspectable",
         "title_font_size": 50,
         "title_lines": [
-          "10,040 pollutant-day",
+          "10,079 pollutant-day",
           "observations, made inspectable"
         ]
       },
-      "sha256": "c5b89cb563342634abe2931e52d995bb8136d13a787313bca5e25bd7a657129f",
+      "sha256": "104bd7ea8e690c62a83e6c7498f9a58a0a5912b31974cadf060f77e05e2bf7ef",
       "width": 1080
     },
     "aq26-weekly-card.png": {
-      "bytes": 92982,
+      "bytes": 94556,
       "format": "PNG",
       "height": 1080,
       "layout": {
@@ -209,18 +209,18 @@
         "subtitle_lines": [
           "Official records, reproducible calculations, visible gaps and explicit limits."
         ],
-        "title": "10,040 pollutant-day observations, made inspectable",
+        "title": "10,079 pollutant-day observations, made inspectable",
         "title_font_size": 50,
         "title_lines": [
-          "10,040 pollutant-day",
+          "10,079 pollutant-day",
           "observations, made inspectable"
         ]
       },
-      "sha256": "60758ea154f87fba1c946370dce59d521c26223f3dc21b57f14feb55899b9760",
+      "sha256": "9f957cb5f917fe98c5a62fd84753e9be7754342848ab9fb004b22736764c2778",
       "width": 1080
     },
     "aq26-x-briefing.jpg": {
-      "bytes": 170066,
+      "bytes": 170193,
       "format": "JPEG",
       "height": 900,
       "layout": {
@@ -239,7 +239,7 @@
           "England’s 30-day air-quality evidence"
         ]
       },
-      "sha256": "7d89b8269ebf0d1b547b0404a3dc80e15c038ce56e73b6c65c09d004f09c3019",
+      "sha256": "2ecab0c2dea37dcf85296bebd3cc7644b3ff181bf8fa32fa686f130cc523ffb3",
       "width": 1600
     }
   },
@@ -253,90 +253,90 @@
       "preserve_reviewed_panel": true
     },
     "decorative_assets_are_not_evidence": true,
-    "evidence_payload_sha256_after": "d2fddb6f02f8dd6e314fe1f3447fb3a42ece486d59e866944311dea5bf258533",
-    "evidence_payload_sha256_before": "d2fddb6f02f8dd6e314fe1f3447fb3a42ece486d59e866944311dea5bf258533",
+    "evidence_payload_sha256_after": "577f8ee9bbca926cfe6ddba12bedac5369c910b7ea07da484d1796b491d9151b",
+    "evidence_payload_sha256_before": "577f8ee9bbca926cfe6ddba12bedac5369c910b7ea07da484d1796b491d9151b",
     "fallback_policy": "fail_closed",
     "fresh_ai_generation_during_release": false,
     "iso_weekday": 0,
     "manifest_sha256": "d59534a78c24f7d5513f776bdc2509df04bcefcf421e762208eaa6c27a5529b8",
     "outputs": {
       "aq26-facebook-briefing.jpg": {
-        "bytes": 188319,
+        "bytes": 179140,
         "height": 1350,
-        "input_sha256": "4555799e2ae7ad4d9c9366658b5fa493bd3fe3f3f818a8703234a38290f0db63",
-        "output_sha256": "1d30cae1a502e9f790fa4b30df42f3b09f290e8c02813aabd5d6b491f9c6de8b",
+        "input_sha256": "dd7ba23775bc0c9cfc3328a9f900b5b44e28cda856a0c51c7710958eeb5480bd",
+        "output_sha256": "6f87091d8c42f934d676b9e4bfff3aac4434e7a283134895c8f5eaede3b4ddc5",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-instagram-01.jpg": {
-        "bytes": 144788,
+        "bytes": 143098,
         "height": 1350,
-        "input_sha256": "1b0c118ca4fbca8d7ac2b1d5e42e8bb2b09a87156cf8e6a2cff3586724efce33",
-        "output_sha256": "b7e00ef35010a742922d95af926cac1e53090954338daecd63de5fcec411ed0f",
+        "input_sha256": "d0e4bd5144936f3f3a2c0e970256996b5f747463adc345df6f9e5a368705a4e6",
+        "output_sha256": "5c80ae6f608664f9c680cd29a42e8b36cd3327650d4d5c5f545de393f01f1ba0",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-instagram-02.jpg": {
-        "bytes": 134844,
+        "bytes": 134647,
         "height": 1350,
-        "input_sha256": "211aa3aba2a1b9c48ac8ab1c1764320b76db2319fc55876f9e2628b69ae5e596",
-        "output_sha256": "545c59d049af181c6ac68a91da2e4125b7b6fcd9d51032855715460428f0bd65",
+        "input_sha256": "51e395e84880180e831916e72e1a639516d28cf468559d7fa0099a0335b61d3a",
+        "output_sha256": "206494b0ceac3a3503f11395da378627c10788732bd3fabb928130c0802b9f93",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-instagram-03.jpg": {
-        "bytes": 116845,
+        "bytes": 115900,
         "height": 1350,
-        "input_sha256": "2c9402ded2adb2ed870405b9ecd624402c46b9861bf9c7d6aed8af95f36572dc",
-        "output_sha256": "2f9c943338b88f79489f467c38e4ff5675e4528dd1d564e94913c8b801cc801b",
+        "input_sha256": "df03b9ed7228be0f3bf7e13e6b8af430a5f2eb74efa194ec75c1f43872e8c44b",
+        "output_sha256": "699bb38e858d0a0436d43b87d9772d60b4dbc18c1804274d23c40c03f29dc54a",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-instagram-04.jpg": {
-        "bytes": 149077,
+        "bytes": 148246,
         "height": 1350,
-        "input_sha256": "a12c2b1f42cbc8de0f81be7b04e0184fb0e64149909a81209755c108c945108b",
-        "output_sha256": "681d38586930fdb6cd6013f3344600704aff6fef929f05800dc8533c3764a186",
+        "input_sha256": "5864035f528c8078db5b7d48109b678f7f92178c13d3eb20b2ba58cf1c555770",
+        "output_sha256": "5468bd5593c80545aeda59a4e1b9bdcac61b5b5c3e40545402b5d01858c7dcc0",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-instagram-05.jpg": {
-        "bytes": 152894,
+        "bytes": 141995,
         "height": 1350,
-        "input_sha256": "728b8be8bb2142aef3607ae820295684e5ccd02e56b24ce50540184589c2b540",
-        "output_sha256": "37220b7feb1f00dd1feed0ceeb20ccb4af51a23bd72b3f2d11315a74da45feb0",
+        "input_sha256": "eee6255f9bb10cbeea4267b97d86c11c5f8228a9b57693fd865c42ca5e50df63",
+        "output_sha256": "3280267a0b47699c0854f75765cc86095b01c26aa46a02b7d59547ab347c51e1",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-website-share.jpg": {
-        "bytes": 103502,
+        "bytes": 94827,
         "height": 630,
-        "input_sha256": "bbf09e5fe9b6d820cb047042e2d1999fafd02ec333da8edcbfdf1caa675e1ef1",
-        "output_sha256": "7819f6b54178581466a2ec52061780af51f53a6efde2d5703a7f8b0db4c439ee",
+        "input_sha256": "b5dff5e0c8e61d603308f93caf1f3aa8f30380c8bb78d4c54b8ad46970256e85",
+        "output_sha256": "dd9b6b8190675918c81973e29b1b18255f60e0aa56915d551d4b496d6c2066ea",
         "panel_scale": 0.92,
         "width": 1200
       },
       "aq26-weekly-card.jpg": {
-        "bytes": 173617,
+        "bytes": 166286,
         "height": 1080,
-        "input_sha256": "a86ce6ccf8eca03267a0c67079b2187194eaf64cfa4f951ae1b587f6f1a224ab",
-        "output_sha256": "6fd0570be407f2fc470cb5a62b56ccb0e5f0229d3ec6d032da4fc0b7c6d44eb1",
+        "input_sha256": "e4c372ac7b63e55759412d38f6a3e4ad8d01776af677ba876f04bfc3b1cda436",
+        "output_sha256": "065dc3ad81f1c9dd8b4f517c960a611780d850356589cf0ddd201c702019a39b",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-weekly-card.png": {
-        "bytes": 382209,
+        "bytes": 361089,
         "height": 1080,
-        "input_sha256": "301d3aa9b89d389615a507a150d6d30c24ab24f8a579ffabb1924e0b3911326d",
-        "output_sha256": "698a7cb926962a1ea298b90c94e538e73ecb9778e3022bfd8229a89e40479f48",
+        "input_sha256": "08f9ec2f889129fd24c1308aaee8fac55c1ddc1bdd4fb13a2799938ae2b4e1a8",
+        "output_sha256": "c0e54b6ff319d2d501e03f3d4fecd7e496b9c0db52bab3c6f623cbd569565d72",
         "panel_scale": 0.92,
         "width": 1080
       },
       "aq26-x-briefing.jpg": {
-        "bytes": 164499,
+        "bytes": 154946,
         "height": 900,
-        "input_sha256": "f94112ab8232cc49f33328e656221d95efba2c4471b5243af63b9b8e2c669cfe",
-        "output_sha256": "cff81b55d8b328bb86d4821bb603278c5bd9e7fb6b83efedec7be9b4a8c995c8",
+        "input_sha256": "902b733556560ec0da392585804d4d66c68aac9e58766ed5b77c6b725c4a9fbd",
+        "output_sha256": "5fec0b85c7202ff6b373b89556572465220b52c6598683a06c36eef6477761c2",
         "panel_scale": 0.92,
         "width": 1600
       }
@@ -354,7 +354,7 @@
       "source": "user_supplied_weekly_asset_08_2026-07-18",
       "width": 1080
     },
-    "selection_date": "2026-12-21",
+    "selection_date": "2026-12-28",
     "source_attribution_allowed": false,
     "strict_rotation": true,
     "weekday": "monday"

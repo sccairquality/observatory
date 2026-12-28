@@ -1,0 +1,46 @@
+{
+  "authoritative_public_summary": "outputs/api/public_release_summary.json",
+  "claim_boundary": "The public website may report verified acquisition, quality screening and explicitly bounded record-linkage results. It may not convert them into source attribution or causal findings.",
+  "contract_sha256": "af5288a1f8ed7e0147bc3412fdbb009aced79454c68ac5233086aa7baa6cecf3",
+  "convergence_message": "Any internal screening signals remain withheld from an England-wide conclusion until the governed current-data coverage gate passes.",
+  "current_evidence_geography": "England",
+  "data_availability_publication_allowed": true,
+  "england_wide_current_assessment_allowed": false,
+  "environmental_assessment_message": "No England-wide current environmental assessment is published because the governed monitoring coverage and freshness gate was not met.",
+  "environmental_assessment_status": "not_assessable_incomplete_england_coverage",
+  "generated_at_utc": "2026-12-24T07:00:58+00:00",
+  "harvest_integrity": {
+    "complete_mandatory_harvest": true,
+    "mandatory_context_harvest_status": "passed",
+    "mandatory_failures": [],
+    "primary_measurement_acquisition_status": "passed",
+    "status": "passed"
+  },
+  "programme_scope": "England",
+  "public_release_summary_sha256": "bda99e096cef9046b640e6fce7b187728efcd43b4dee4007997f8f1e2ea1c37a",
+  "public_wording": "Acquisition status distinguishes primary monitoring evidence from mandatory contextual sources. A degraded context harvest may support a clearly labelled data-availability release, but not an environmental episode, source, compliance, exposure or health finding. No England-wide current environmental assessment is published because the governed monitoring coverage and freshness gate was not met. Any internal screening signals remain withheld from an England-wide conclusion until the governed current-data coverage gate passes.",
+  "run_cadence": "daily",
+  "scientific_claim_publication_allowed": false,
+  "scientific_episode_release": {
+    "assessment_status": "not_assessable_incomplete_england_coverage",
+    "blockers": [
+      "Missing required evidence dimension: competing source assessment",
+      "Missing required evidence dimension: regional model context",
+      "Event remains below source-consistent hypothesis: episode-0bd0e1850896259606f0",
+      "Event remains below source-consistent hypothesis: episode-3005984982b41bed886c",
+      "The governed England-wide coverage/freshness gate did not pass; station-level screening evidence cannot be promoted as an England-wide current assessment."
+    ],
+    "missing_dimensions": [
+      "competing_source_assessment",
+      "regional_model_context"
+    ],
+    "passed": false,
+    "screening_evaluable": false,
+    "screening_event_count": 2,
+    "status": "blocked"
+  },
+  "social_publication_allowed": false,
+  "source_attribution_allowed": false,
+  "status": "aq26_public_release_status",
+  "website_publication_allowed": true
+}
